@@ -1,4 +1,4 @@
-# Welcome to the Mezzmo Trailer Checker Wiki!
+# Welcome to the Mezzmo Trailer Checker wiki!
 
 ## A tool designed to help you manage your Mezzmo Movie Trailers / Previews
 
