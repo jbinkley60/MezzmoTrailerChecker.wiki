@@ -10,12 +10,13 @@ There is a lot of information in this Wiki and it may feel a bit daunting to get
 
 <br>
 
-Getting started with the Mezzmo Trailer Checker a fairly simple 4 step process:
+Getting started with the Mezzmo Trailer Checker a fairly simple 5 step process:
 
-1. Download the latest version of the Mezzmo Artwork checker from the [Releases](https://github.com/jbinkley60/MezzmoTrailerChecker/releases) section of the GitHub page.  Look for the Latest Version tag (in this case 0.0.1) and click on the first Zip file in the Assets section.  In this case it is mezzmo_trailer_checker_v.0.0.1.zip .  The tool is distributed this way because it contains 2 binaries which are required for operation.  The binary files are [ffmpeg](https://ffmpeg.org/) and [yt-dlp](https://github.com/yt-dlp/yt-dlp) both for Windows.
-2. Unzip the downloaded release zip file into the folder in which you want to run on your system.  It is highly suggested to unzip this file into an empty folder which will only contain the Mezzmo Trailer checker.
-3. Update the config.txt file to fit your environment.  The instructions can be [found here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).
-4. Run the Mezzmo Trailer Checker tool.  
+1. Ensure Python 3.x is loaded on the Windows computer which will be running this tool.  Python3.x can be [found here](https://www.python.org/downloads/).
+2. Download the latest version of the Mezzmo Artwork checker from the [Releases](https://github.com/jbinkley60/MezzmoTrailerChecker/releases) section of the GitHub page.  Look for the Latest Version tag (in this case 0.0.1) and click on the first Zip file in the Assets section.  In this case it is mezzmo_trailer_checker_v.0.0.1.zip .  The tool is distributed this way because it contains 2 binaries which are required for operation.  The binary files are [ffmpeg](https://ffmpeg.org/) and [yt-dlp](https://github.com/yt-dlp/yt-dlp) both for Windows.
+3. Unzip the downloaded release zip file into the folder in which you want to run on your system.  It is highly suggested to unzip this file into an empty folder which will only contain the Mezzmo Trailer checker.
+4. Update the config.txt file to fit your environment.  The instructions can be [found here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).
+5. Run the Mezzmo Trailer Checker tool.  Instructions can be [found here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker). 
 
 <br>
 
@@ -28,6 +29,8 @@ Team Kodi has done a great job adding UPnP capabilities to Kodi and there are a 
 I will warn you upfront that if you are a longtime Kodi user you will want to think differently about a number of items, especially things like prior limitations of a flat database structure, much greater flexibility on managing your library and thinking about all the new things you can do with your new setup (and free time).  Daily I read the Kodi forums and see folks asking questions on whether they can do XYZ with Kodi and some of the other library sharing solutions.  The answer is regularly either "No" or "Yes but" whereas the answer most often with Mezzmo and the Mezzmo Kodi addon, is "definitely yes."  I believe over time you will agree.         
 
 There are two main, one on the [Mezzmo forums](http://forum.conceiva.com/showthread.php/10443-Mezzmo-Trailer-Checker) and the other on the [Kodi forums](https://forum.kodi.tv/showthread.php?tid=366906).  You can use for either help. I monitor both of them.
+
+<br>
 
 Good luck and happy viewing. 
 
