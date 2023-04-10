@@ -1,0 +1,64 @@
+Last updated April 10, 2023
+
+There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
+
+
+### Command options
+
+The Mezzmo Trailer checker has a small set of commands to operate the tool, download trailers, update your database and provide CSV output reports.
+
+|       Command         |                   Function                                                                       |
+|-----------------------|--------------------------------------------------------------------------------------------------|
+| sync                  | Syncs the Mezzmo Trailer Checker to the Mezzmo database without fetching any trailers.           |
+| trailer               | Runs the trailer checker normally starting with the first / oldest movie in the Mezzmo database. |
+| trailer new           | Runs the trailer checker normally starting with the newest movie in the Mezzmo database.         |
+| csv trailer           | Creates a CSV file with the trailer information in the Mezzmo Trailer Checker                    |
+| csv history           | Creates a CSV file with the history information in the Mezzmo Trailer Checker                    |
+
+<br>
+
+**Example use**: trailer_checker.py sync
+
+<br>
+    
+### Recommended Usage Sequence
+
+Open a command window and run trailer_checker.py
+
+* run trailer_checker.py sync
+* run trailer_checker.py trailer or
+* run trailer_checker.py new
+* run trailer_checker.py csv trailer
+* review CSV file which has a complete listing of Mezzmo trailers
+
+**Notes**
+* The sync command is only suggested as the first step when running the Mezzmo Trailer Checker for the first time.  This step will ensure the tool can connect to your Mezzmo database server, get current trailer information and import the data into the Mezzmo Trailer checker prior to attempting to download trailers.
+* When you run the trailer command the sync process is one of the first things the Mezzmo Trailer Checker does, to grab any new trailers which have been added to Mezzmo since the last time the tool was run.  
+
+### Output and Logs
+
+When you run the Mezzmo Trailer Checker it will output the most important information to the command window so you have a summary of what it is doing.  For example it will show the various checks, download statuses and Mezzmo database updates.  Certain errors, like a You Tube trailer no longer being available or skipping a movie which already has local trailer information will be displayed.
+
+Here's a sample display of running the Mezzmo Trailer Checker against with the configuration file set to check 2 monies:
+
+
+![output3](https://user-images.githubusercontent.com/63779136/230903914-767bbdd4-babb-4f9d-ac80-292d10be19ab.jpg)
+
+<br>
+
+Here is the more detailed corresponding output from the logfile, specified on the configuration file.
+
+![output4](https://user-images.githubusercontent.com/63779136/230904701-05ca54c5-96f5-487d-8d56-88ab2a95c250.jpg)
+
+Additional logging enhancements will be added in upcoming releases of the tool.
+
+
+<br>
+<br>
+
+
+
+
+
+
+         
