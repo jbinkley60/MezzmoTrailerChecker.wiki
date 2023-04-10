@@ -28,7 +28,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 * Since this tool modifies your Mezzmo database, please backup your Mezzmo database before using the Mezzmo Trailer Checker
 * It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown.
 * If all of your clients are Kodi clients then Local Trailers Only can be set to Yes but if you add web or other You Tube based trailer clients, the You Tube trailer URLs will no longer be in your Mezzmo database.  If you unsure, leave it set to No.  This does not take any more storage space since these are simply URLs and not trailer files.
-* If you have Kodi clients it is highly recommended that you leave Prefer Local Trailers set to yes and enable in the Mezzmo Kodi addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
+* If you have Kodi clients it is highly recommended that you leave Prefer Local Trailers set to yes and enabled in the Mezzmo Kodi addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
 
 
 <br>
