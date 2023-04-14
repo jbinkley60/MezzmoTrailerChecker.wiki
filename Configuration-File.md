@@ -1,4 +1,4 @@
-Last updated April 10, 2023
+Last updated April 14, 2023
 
 <br>
 
@@ -21,7 +21,8 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | Yes                   | Order by size (largest trailers first)                                                     |
 | No			| Local trailers only (If Yes, removes You Tube URL trailers once trailers are downloaded)   |
 | logfile.txt		| Location of detailed logfile                                                               |
-
+| 10000                 | Number of movies during check (max 10000)                                                  |
+| 200                   | Daily You Tube download limit (recommended not to change)                                  |
 
 **Notes**
 
