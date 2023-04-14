@@ -1,4 +1,4 @@
-Last updated April 10, 2023
+Last updated April 14, 2023
 
 There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -14,6 +14,9 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | trailer new           | Runs the trailer checker normally starting with the newest movie in the Mezzmo database.         |
 | csv trailer           | Creates a CSV file with the trailer information in the Mezzmo Trailer Checker                    |
 | csv history           | Creates a CSV file with the history information in the Mezzmo Trailer Checker                    |
+| check                 | Updates missing trailer duration, size or resolution information in the Checker database         |
+| check new             | Updates and overwrites trailer duration, size and resolution fields in Checker database          |
+| stats                 | Generates summary statistics for trailers                                                        |                                                                                                 
 
 <br>
 
@@ -31,9 +34,12 @@ Open a command window and run trailer_checker.py
 * run trailer_checker.py csv trailer
 * review CSV file which has a complete listing of Mezzmo trailers
 
+
 **Notes**
 * The sync command is only suggested as the first step when running the Mezzmo Trailer Checker for the first time.  This step will ensure the tool can connect to your Mezzmo database server, get current trailer information and import the data into the Mezzmo Trailer checker prior to attempting to download trailers.
 * When you run the trailer command the sync process is one of the first things the Mezzmo Trailer Checker does, to grab any new trailers which have been added to Mezzmo since the last time the tool was run.  
+* Run "trailer_checker.py check" after you have made manual changes to the trailer files     .
+
 
 ### Output and Logs
 
