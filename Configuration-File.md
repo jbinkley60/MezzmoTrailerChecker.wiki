@@ -31,6 +31,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 * It is also highly suggested to run this tool with the Mezzmo server service stopped and the Mezzmo GUI shutdown.
 * If all of your clients are Kodi clients then Local Trailers Only can be set to Yes but if you add web or other You Tube based trailer clients, the You Tube trailer URLs will no longer be in your Mezzmo database.  If you unsure, leave it set to No.  This does not take any more storage space since these are simply URLs and not trailer files.
 * If you have Kodi clients it is highly recommended that you leave Prefer Local Trailers set to yes and enabled in the Mezzmo Kodi addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
+* While the location of trailers and the Mezzmo database can be run off of a NAS storage device, drive letters are required in Windows.  Virtual mount points like \\MyNAS\MyDrive\ are currently not supported.  They need to be assigned a drive letter in Windows.  
 
 **Recommendation**
 
