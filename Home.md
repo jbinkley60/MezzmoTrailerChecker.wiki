@@ -21,7 +21,7 @@ Updated April 10, 2023
 
 * Read current You Tube movie trailer information from the Mezzmo database
 * Track movies which have local trailers, which don't and last checked time
-* Download high quality trailers from You Tube for local hosting
+* Download high quality trailers from You Tube for local playback with daily limit setting
 * Automatically normalize and trim the You Tube trailers names
 * User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
 * Option to set the maximum duration of trailers
