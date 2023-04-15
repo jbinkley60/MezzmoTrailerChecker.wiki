@@ -32,7 +32,12 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 * If all of your clients are Kodi clients then Local Trailers Only can be set to Yes but if you add web or other You Tube based trailer clients, the You Tube trailer URLs will no longer be in your Mezzmo database.  If you unsure, leave it set to No.  This does not take any more storage space since these are simply URLs and not trailer files.
 * If you have Kodi clients it is highly recommended that you leave Prefer Local Trailers set to yes and enabled in the Mezzmo Kodi addon [settings](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Mezzmo-Kodi-Addon-Settings#view).
 
+**Recommendation**
 
+While there are a number of options, the first 3 are the most important and define where the Trailer Checker will find your Mezzmo database and store downloaded trailers.  You might want to change the movies to fetch number to 1 to start with to ensure things are working properly and then increase it once you are comfortable with how things are working.  In most cases the default values will be fine for your environment.
+
+<br>
+<br>
 <br>
 
 
