@@ -24,6 +24,7 @@ Updated April 10, 2023
 * Download high quality trailers from You Tube for local hosting
 * Automatically normalize and trim the You Tube trailers names
 * User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
+* Option to set the maximum duration of trailers
 * Automatically move trailers to designated location (i.e. NAS, local disk etc.)
 * Option for automatically locking the Mezzmo metadata to avoid overriding trailer information
 * Option for how many movies to check in each batch run of the Mezzmo Trailer Checker
