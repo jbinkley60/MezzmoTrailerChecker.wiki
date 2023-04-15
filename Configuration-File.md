@@ -18,8 +18,9 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | 1080			| Maximum resolution (1080, 720 or 480) of local trailers to be fetched                      |
 | 240                   | Maximum duration of trailer to download in seconds (180-300 recommended)                   |           
 | Yes			| Lock metadata in Mezzmo after completion (prevents Mezzmo from overwriting trailer info)   |                               
-| Yes			| Prefer Local Trailers (places local trailers ahead of You Tube URL trailers)               | 
-| Yes                   | Order by size (largest trailers first)                                                     |
+| Yes			| Prefer Local Trailers (places local trailers ahead of You Tube URL trailers)               |
+| Yes                   | Prefer "official" trailers                                                                 |
+| Yes                   | Order by size (largest trailers first) otherwise by highest resolution first               |
 | No			| Local trailers only (If Yes, removes You Tube URL trailers once trailers are downloaded)   |
 | logfile.txt		| Location of detailed logfile                                                               |
 | 10000                 | Number of movies during check (max 10000)                                                  |
