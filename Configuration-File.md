@@ -34,7 +34,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 
 **Recommendation**
 
-While there are a number of options, the first 3 are the most important and define where the Trailer Checker will find your Mezzmo database and store downloaded trailers.  You might want to change the movies to fetch number to 1 to start with to ensure things are working properly and then increase it once you are comfortable with how things are working.  In most cases the default values will be fine for your environment.
+While there are a number of options, the first 3 are the most important and define where the Trailer Checker will find your Mezzmo database and store downloaded trailers.  You might want to change the number of movies to fetch to 1 to start with to ensure things are working properly and then increase it once you are comfortable.  In most cases the default values will be fine for your environment.
 
 <br>
 <br>
