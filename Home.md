@@ -25,6 +25,7 @@ Added command line options for checking / updating trailer resolution, size and 
 **Potential Upcoming Features**  <br>
 * Add the ability to fetch trailers by movie name or list of names in a file
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
+* Add the ability to clear statuses in the tracker database (i.e. Bad, Long, All etc..) 
 
 
 ***
