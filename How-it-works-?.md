@@ -10,7 +10,7 @@ The Mezzmo Trailer Checker runs on a Windows PC with Python 3.x loaded.  The Mez
 
 The Mezzmo Trailer checker is written in Python but leverages 2 very common tools to do a lot of the work.  First, the [YT-DLP](https://github.com/yt-dlp/yt-dlp) tool is used to handle the You Tube downloading of trailers and trailer format information.  Additionally the [ffmpeg](https://ffmpeg.org/) tool is used to mux audio / video streams together for 1080P trailers and to provide trailer information like trailer duration.  If you download the Mezzmo Trailer Checker tested releases these files are included. You are welcome to provide your own version of these files but support will be limited if there are issues.  
 
-Another question which often arises is that since Python, YT-DLP and ffmpeg all have Linux versions, can I run the Mezzmo Trailer Checker on Linux ?  I won't say that it isn't possible but the Mezzmo Trailer Checker is currently written to run on Microsoft Windows, like Mezzmo.  Thee might be a Linux tested version available in the future but it currently is not planned.        
+Another question which often arises is that since Python, YT-DLP and ffmpeg all have Linux versions, can I run the Mezzmo Trailer Checker on Linux ?  I won't say that it isn't possible but the Mezzmo Trailer Checker is currently written to run on Microsoft Windows, like Mezzmo.  There might be a Linux tested version available in the future but it currently is not planned.        
 
 
 <br>
