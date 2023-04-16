@@ -35,7 +35,7 @@ Here are more details on the Mezzmo Trailer Checker decision process for keeping
 This may seem a bit daunting but the goal is to provide you with flexibility and automate to your preferences so that you minimize your manual efforts managing your environment.  
 
 
-Screen Output & Stats
+### Screen Output & Stats
 
 When you run the Mezzmo Trailer Checker, I've tried to balance what is written to the screen vs. what is logged to the Logfile setting in the configuration file.  The logfile will contain a lot more information and I may add a debug setting / option in the future for even more information to be written to the logfile.  
 
