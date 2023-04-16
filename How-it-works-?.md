@@ -6,7 +6,7 @@ Updated April, 2023
 
 ![trailer-checker1](https://user-images.githubusercontent.com/63779136/232294781-3492fc47-8798-405a-9001-63a5039d852e.jpg)
 
-The Mezzmo Trailer Checker runs on a Windows PC with Python 3.x loaded.  The Mezzmo Trailer Checker database syncs with Mezzmo's database to retrieve and update trailer information.  As new local trailers are downloaded, the Mezzmo Trailer Checker will update its database to track which Mezzmo movies have local trailers and when the last time they were checked.  If the checker has downloaded new local trailers it will update the Mezzmo database with the new local trailer information based upon the preferences you have selected in the [configuration file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).  The various Mezzmo clients will then be able to play the updated local trailers.  The Mezzmo Kodi addon will handle distributing trailer information via its sync process between Mezzmo and the clients.
+The Mezzmo Trailer Checker runs on a Windows PC with Python 3.x loaded.  The Mezzmo Trailer Checker database syncs with Mezzmo's database to retrieve and update trailer information.  As new local trailers are downloaded, the Mezzmo Trailer Checker will update its database to track which Mezzmo movies have local trailers and when the last time they were checked.  If the checker has downloaded new local trailers it will update the Mezzmo database with the new local trailer information based upon the preferences you have selected in the [configuration file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) and move the local trailers to the appropriate storage location.  The various Mezzmo clients will then be able to play the updated local trailers from the Mezzmo server.  The Mezzmo Kodi addon will handle distributing trailer information via its sync process between Mezzmo and the Kodi clients.
 
 The Mezzmo Trailer checker is written in Python but leverages 2 very common tools to do a lot of the work.  First, the [YT-DLP](https://github.com/yt-dlp/yt-dlp) tool is used to handle the You Tube downloading of trailers and trailer format information.  Additionally the [ffmpeg](https://ffmpeg.org/) tool is used to mux audio / video streams together for 1080P trailers and to provide trailer information like trailer duration.  If you download the Mezzmo Trailer Checker tested releases these files are included. You are welcome to provide your own version of these files but support will be limited if there are issues.  
 
@@ -17,9 +17,9 @@ Another question which often arises is that since Python, YT-DLP and ffmpeg all 
 
 ### Trailer Preferences
 
-The Mezzmo Trailer checker has a few preferences in the configuration file to allow tailoring to your specific needs.  I generally recommend not changing the default configuration preferences but thee may be times where you want to or change are required for specific needs.  Most of the preferences are specifically designed to place the trailers in your preferred order so that the ones highest in the trailer listing are the ones you prefer to view.  
+The Mezzmo Trailer checker has a few preferences in the configuration file to allow tailoring to your specific needs.  I generally recommend not changing the default configuration preferences but there may be times where you want to or changes are required for specific needs.  Most of the preferences are specifically designed to place the trailers in your preferred order so that the ones highest in the trailer listing are the ones you prefer to view.  
 
-Due to all of the various options, there is a specific sequence which the Mezzmo Trailer Checker goes through to decide the trailer order.  
+Due to all of the various options, there is a specific sequence which the Mezzmo Trailer Checker goes through to decide the proper trailer order.  
 
 Here are more details on the Mezzmo Trailer Checker decision process for keeping and ordering Mezzmo trailers:
 
