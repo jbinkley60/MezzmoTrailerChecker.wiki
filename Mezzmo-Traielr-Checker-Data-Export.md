@@ -1,0 +1,61 @@
+### CSV Data Export
+
+Last updated April 16, 2023
+
+The Mezzmo Trailer Checker Kodi Addon maintains a database on Mezzmo trailers and movies, a status on when the last time they were checked for local trailers, local trailer information and more.  The local trailer information is updated when new trailers are downloaded or new trailers and movies are added to Mezzmo. The local trailer information includes when it was added to the database, the local trailer name matched to the You Tube name,  trailer file size, trailer file size, trailer duration and more.  The checker database also contains a history file which tracks trailer changes over time. 
+
+The Mezzmo Trailer Checker can export this information into 2 files (mTrailer and mHistory) by running the checker with the csv option.
+
+For example:  **trailer_checker.py csv**
+
+<br>
+
+Here are the fields in the two CSV files: <br>
+
+**mTrailers table**  <br>
+
+|      Field Name       |                                    Definition                                         |
+|-----------------------|--------------------------------------------------------------------------------------------|
+| dateAdded             | When the trailer was added to the Mezzmo Trailer Checker database                          |
+| mgofile_title         | The Mezzmo movie title associated with this trailer                                        |
+| mgofile_file          | The Mezzmo file name for the movie this trailer is associated with                         |
+| extras_ID             | The trailer order number for this movie                                                    |
+| extras_FileID		| The Mezzmo file number which corresponds to the movie this trailer is associated with      |
+| extras_TypeUID        | Mezzmo number which corresponds to the trailer format                                      |
+| extras_file           | The Mezzmo file name for this trailer                                                      |           
+| mgofile_lock          | Mezzmo lock value for this movie 0 = unlocked 1 = locked                                   |                               
+| lastchecked		| Last time this trailer was checked or the associated data was updated                      |
+| tr_resol              | Trailer resolution:  360, 480, 720 or 1080P                                                |
+| tr_size               | Trailer file size in bytes                                                                 |
+| trStatus		| Yes = Good, Bad = Unable to be downloaded from You Tube, Long = Longer than max setting    |
+| trDuration		| Length of trailer in seconds                                                               |
+| var1                  | Future use                                                                                 |
+| var2                  | Future use                                                                                 |
+| var3                  | Future use                                                                                 |
+| var4                  | Future use                                                                                 |
+
+<br>
+
+**mHistory table** <br>
+ 
+|     Field Name        |                                     Definition                                             |
+|-----------------------|--------------------------------------------------------------------------------------------|
+| dateAdded             | When the trailer was added to the Mezzmo Trailer Checker database                          |
+| mgofile_title         | The Mezzmo movie title associated with this trailer                                        |
+| mgofile_file          | The Mezzmo file name for the movie this trailer is associated with                         |
+| extras_ID             | The trailer order number for this movie                                                    |
+| extras_FileID		| The Mezzmo file number which corresponds to the movie this trailer is associated with      |
+| extras_TypeUID        | Mezzmo number which corresponds to the trailer format                                      |
+| extras_file           | The Mezzmo file name for this trailer                                                      |           
+| mgofile_lock          | Mezzmo lock value for this movie 0 = unlocked 1 = locked                                   |                               
+| tr_res                | Trailer resolution:  360, 480, 720 or 1080P                                                |
+| tr_size               | Trailer file size in bytes                                                                 |
+| newfile               | Downloaded You Tube trailer name without path                                              |
+| lastchecked		| Last time this trailer was checked or the associated data was updated                      |
+| trStatus		| This will generally be blank since status is updated after the mTrailer table is updated   |
+| trDuration		| Length of trailer in seconds                                                               |
+| var1                  | Future use                                                                                 |
+| var2                  | Future use                                                                                 |
+| var3                  | Future use                                                                                 |
+| var4                  | Future use                                                                                 |
+  
