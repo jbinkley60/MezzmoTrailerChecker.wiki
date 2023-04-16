@@ -48,6 +48,18 @@ Here's the more detailed logfile.txt logging:
 
 ![output4](https://user-images.githubusercontent.com/63779136/232314006-2d9e2766-047a-4cbc-8467-6d7a4a5f790f.jpg)
 
+Each time you run the Mezzmo Trailer Checker with the trailer command, in addition to the screen output above, you will get a set of statistics for that run of the checker and for the day:
+
+<br>
+
+![output5](https://user-images.githubusercontent.com/63779136/232314476-4d1f5582-25c1-48ce-b3f1-19d15c160efc.jpg)
+
+<br>
+
+Lastly, when you run the Mezzmo Trailer Checker with the stats command, you can see a current sets of statistics from teh tracker database.
+
+![output6](https://user-images.githubusercontent.com/63779136/232314479-68cd89d8-c213-41ff-89f6-e8d40369ed27.jpg)
+
 
 <br>
 <br>
