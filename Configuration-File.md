@@ -1,4 +1,4 @@
-Last updated April 15, 2023
+Last updated April 16, 2023
 
 <br>
 
@@ -20,7 +20,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | Yes			| Lock metadata in Mezzmo after completion (prevents Mezzmo from overwriting trailer info)   |                               
 | Yes			| Prefer Local Trailers (places local trailers ahead of You Tube URL trailers)               |
 | Yes                   | Prefer "official" trailers                                                                 |
-| Yes                   | Order by size (largest trailers first) otherwise by highest resolution first               |
+| No                    | Order by size (largest trailers first) otherwise by highest resolution first               |
 | No			| Local trailers only (If Yes, removes You Tube URL trailers once trailers are downloaded)   |
 | logfile.txt		| Location of detailed logfile                                                               |
 | 10000                 | Number of movies during check (max 10000)                                                  |
