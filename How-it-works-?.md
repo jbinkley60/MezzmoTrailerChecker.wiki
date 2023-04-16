@@ -38,11 +38,15 @@ This may seem a bit daunting but the goal is to provide you with flexibility and
 
 ### Screen Output & Stats
 
-When you run the Mezzmo Trailer Checker, I've tried to balance what is written to the screen vs. what is logged to the Logfile setting in the configuration file.  The logfile will contain a lot more information and I may add a debug setting / option in the future for even more information to be written to the logfile.  
+When you run the Mezzmo Trailer Checker, I've tried to balance what is written to the screen vs. what is logged to the Logfile setting in the configuration file.  The logfile will contain a lot more information and I may add a debug setting / option in the future for much more information to be written to the logfile.  As well as you can expect a few more tweaks and enhancements to the logfile logging in the next few releases.
 
 Here's a sample output of the Mezzmo Trailer Checker:
 
+![output3](https://user-images.githubusercontent.com/63779136/232313942-3a9163ac-8729-4f4c-b1d9-8a5d6e38fef9.jpg)
 
+Here's the more detailed logfile.txt logging:
+
+![output4](https://user-images.githubusercontent.com/63779136/232314006-2d9e2766-047a-4cbc-8467-6d7a4a5f790f.jpg)
 
 
 <br>
