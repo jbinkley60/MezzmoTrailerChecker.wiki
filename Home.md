@@ -13,7 +13,7 @@ The Mezzmo Trailer checker is an addon tool designed to help you manage the [loc
 
 ### What's New ?
 
-Updated April 17, 2023
+Updated April 16, 2023
 
 - v0.0.2 update released <br>
 Added checking to ensure ffmpeg, yt-dlp and the Mezzmo database files are found. <br>
