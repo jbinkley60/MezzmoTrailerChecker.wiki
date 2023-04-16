@@ -13,9 +13,22 @@ The Mezzmo Trailer checker is an addon tool designed to help you manage the [loc
 
 ### What's New ?
 
-Updated April 10, 2023
+Updated April 17, 2023
 
-- v0.0.1 Initial alpha code released.
+- v0.0.2 update released <br>
+Added checking to ensure ffmpeg, yt-dlp and the Mezzmo database files are found. <br>
+Added checking for trailer resolution and duration  <br>
+Added additional options including local trailers only, You Tube download limit, prefer local trailers, prefer official trailers and trailer checker option <br>
+Added command line options for checking / updating trailer resolution, size and duration, and statistics <br>
+- v0.0.1 initial alpha release
+
+**Potential Upcoming Features**  <br>
+* Add the ability to fetch trailers by movie name or list of names in a file
+* Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
+
+
+***
+
 
 ### Features
 
@@ -26,11 +39,18 @@ Updated April 10, 2023
 * User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
 * Option to set the maximum duration of trailers
 * Automatically move trailers to designated location (i.e. NAS, local disk etc.)
-* Option for automatically locking the Mezzmo metadata to avoid overriding trailer information
+* Option for automatically [locking](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#metadata-locking) the Mezzmo metadata to avoid overriding trailer information
 * Option for how many movies to check in each batch run of the Mezzmo Trailer Checker
 * Option to limit how many trailers per movie
 * Option to order trailers by size
+* Option to prefer official trailers
 * Option for local trailers only
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
+* Full detailed logfile
+* Full Trailer checker statistics
 
+
+<br>
+<br>
+<br>
 
