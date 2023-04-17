@@ -13,7 +13,13 @@ The Mezzmo Trailer checker is an addon tool designed to help you manage the [loc
 
 ### What's New ?
 
-Updated April 16, 2023
+Updated April 17, 2023
+- v0.0.3 update released -  The tool is now ready for broad testing<br>
+Fixed bug with unicode characters in ffmpeg output file when calculating duration during check function that would cause Trailer Checker to stop. <br>
+Added additional error checking for check function and a status display output for every 100 media file checks. <br>
+Added checking for invalid trailer file names which ffmpeg cannot process.  Trailer files which contain an &. These would be manually added trailers since the checker will automatically remove an & from a trailer file name. <br>
+Added checking for missing trailer files which are in Mezzmo but are not found in the trailer folder. <br>
+Fixed issue where duplicate trailer entries could end up in mTrailer table after reordering due to user preferences causing Mezzmo trailer sequence renumbering and mTemp table not being cleared between movie trailer fetching. <br>  
 
 - v0.0.2 update released <br>
 Added checking to ensure ffmpeg, yt-dlp and the Mezzmo database files are found. <br>
@@ -47,6 +53,8 @@ Added command line options for checking / updating trailer resolution, size and 
 * Option to prefer official trailers
 * Option for local trailers only
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
+* Check feature to update trailer size, resolution and duration after manual trailer changes
+* Added checks for missing trailer files and trailer files with invalid names
 * Full detailed logfile
 * Full Trailer checker statistics
 
