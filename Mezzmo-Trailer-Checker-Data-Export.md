@@ -1,12 +1,12 @@
 ### CSV Data Export
 
-Last updated April 16, 2023
+Last updated April 17, 2023
 
 The Mezzmo Trailer Checker Kodi Addon maintains a database on Mezzmo trailers and movies, a status on when the last time they were checked for local trailers, local trailer information and more.  The local trailer information is updated when new trailers are downloaded or new trailers and movies are added to Mezzmo. The local trailer information includes when it was added to the database, the local trailer name matched to the You Tube name,  trailer file size, trailer file size, trailer duration and more.  The checker database also contains a history file which tracks trailer changes over time. 
 
 The Mezzmo Trailer Checker can export this information into 2 files (mTrailer and mHistory) by running the checker with the csv option.
 
-For example:  **trailer_checker.py csv**
+For example:  **trailer_checker.py csv trailer**
 
 <br>
 
