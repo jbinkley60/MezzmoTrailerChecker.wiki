@@ -29,8 +29,8 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 Open a command window and run trailer_checker.py
 
 * run trailer_checker.py sync
-* run trailer_checker.py trailer or
-* run trailer_checker.py new
+* run trailer_checker.py trailer
+* run trailer_checker.py check
 * run trailer_checker.py csv trailer
 * review CSV file which has a complete listing of Mezzmo trailers
 
