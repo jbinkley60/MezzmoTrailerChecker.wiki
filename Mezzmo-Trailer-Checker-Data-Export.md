@@ -27,12 +27,23 @@ Here are the fields in the two CSV files: <br>
 | lastchecked		| Last time this trailer was checked or the associated data was updated                      |
 | tr_resol              | Trailer resolution:  360, 480, 720 or 1080P                                                |
 | tr_size               | Trailer file size in bytes                                                                 |
-| trStatus		| Yes = Good, Bad = Unable to be downloaded from You Tube, Long = Longer than max setting    |
+| trStatus		| Current status of the trailer in the Checker Database.  See below                          |
 | trDuration		| Length of trailer in seconds                                                               |
 | var1                  | Future use                                                                                 |
 | var2                  | Future use                                                                                 |
 | var3                  | Future use                                                                                 |
 | var4                  | Future use                                                                                 |
+
+<br>
+
+|    trStatus  |         Definition                    |
+|--------------|---------------------------------------|
+| Yes          | Good trailer                          |
+| Bad          | YouTube trailer cannot be downloaded  |
+| Long         | Trailer exceeds maximum duration      |
+| Invalid      | Trailer has invalid name              |
+| Missing      | Trailer file missing                  |
+
 
 <br>
 
