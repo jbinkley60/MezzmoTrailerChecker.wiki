@@ -12,8 +12,8 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | sync                  | Syncs the Mezzmo Trailer Checker to the Mezzmo database without fetching any trailers.           |
 | trailer               | Runs the trailer checker normally starting with the first / oldest movie in the Mezzmo database. |
 | trailer new           | Runs the trailer checker normally starting with the newest movie in the Mezzmo database.         |
-| csv trailer           | Creates a CSV file with the trailer information in the Mezzmo Trailer Checker                    |
-| csv history           | Creates a CSV file with the history information in the Mezzmo Trailer Checker                    |
+| csv trailer           | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the trailer information in the Mezzmo Trailer Checker                    |
+| csv history           | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the history information in the Mezzmo Trailer Checker                    |
 | check                 | Updates missing trailer duration, size or resolution information in the Checker database         |
 | check new             | Updates and overwrites trailer duration, size and resolution fields in Checker database          |
 | stats                 | Generates summary statistics for trailers                                                        | 
@@ -58,7 +58,7 @@ Here is the more detailed corresponding output from the logfile, specified on th
 ![output4](https://user-images.githubusercontent.com/63779136/230904701-05ca54c5-96f5-487d-8d56-88ab2a95c250.jpg)
 
 
-Here is the output when you run "trailer_checker.py show"   
+Here is the output when you run "trailer_checker.py show"  You can see the status of all trailers via the [CSV export](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) capability. 
 
 ![show1](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg)
 
