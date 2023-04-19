@@ -73,7 +73,7 @@ The new local trailers are now ready for playback on the various Mezzmo Kodi and
 
 When you run the Mezzmo Trailer Checker it will output the most important information to the command window so you have a summary of what it is doing.  For example it will show the various checks, download statuses and Mezzmo database updates.  Certain errors, like a You Tube trailer no longer being available or skipping a movie which already has local trailer information will be displayed.
 
-Here's a sample display of running the Mezzmo Trailer Checker against with the configuration file set to check 2 monies:
+Here's a sample display of running the Mezzmo Trailer Checker against with the configuration file set to check 2 movies:
 
 
 ![output3](https://user-images.githubusercontent.com/63779136/230903914-767bbdd4-babb-4f9d-ac80-292d10be19ab.jpg)
