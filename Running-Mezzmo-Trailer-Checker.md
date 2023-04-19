@@ -42,6 +42,32 @@ Open a command window and run trailer_checker.py
 * Run "trailer_checker.py check" after you have made manual changes to the trailer files     .
 
 
+### How to add local trailers
+
+If you are a Mezzmo Kodi addon user or have read this Wiki, you will notice that the theme of almost everything is centered around making things easy to use and as automated as possible.  Adding local movie trailers with the Mezzmo Trailer Checker is no different.  It's a simple 3 step  process:
+
+1. Stop the Mezzmo server process and GUI
+2. Run the Mezzmo Trailer Checker tool with "trailer_checker.py trailer"
+3. Restart the Mezzmo server process and GUI
+
+Here's an example of running the tool against a single movie to see the tool in action.  First we look at the movie in Mezzmo where we see the movie is unlocked and only has You Tube trailers.
+
+
+![usage1](https://user-images.githubusercontent.com/63779136/233150813-5630df66-e420-4130-b128-c9ccceec9154.jpg)
+
+Next I shut down the Mezzmo server service and GUI, then run the Mezmo Trailer Checker Tool, observing the output.
+
+![usage2](https://user-images.githubusercontent.com/63779136/233150817-d6d64c96-c9ad-4ae7-b59d-3813559997b8.jpg)
+
+Lastly, I restart the Mezzmo server service and GUI.  Now I see the movie is locked and the local trailers have been placed ahead of the You Tube trailers (based upon my config preferences).
+
+![usage3](https://user-images.githubusercontent.com/63779136/233150820-fce3b65c-24c6-4c15-bd11-b9adca9c9094.jpg)
+
+The new local trailers are now ready for playback on the various Mezzmo Kodi and non-Kodi clients.
+
+<br>
+
+
 ### Output and Logs
 
 When you run the Mezzmo Trailer Checker it will output the most important information to the command window so you have a summary of what it is doing.  For example it will show the various checks, download statuses and Mezzmo database updates.  Certain errors, like a You Tube trailer no longer being available or skipping a movie which already has local trailer information will be displayed.
