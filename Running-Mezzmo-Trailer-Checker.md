@@ -57,6 +57,7 @@ Here is the more detailed corresponding output from the logfile, specified on th
 
 ![output4](https://user-images.githubusercontent.com/63779136/230904701-05ca54c5-96f5-487d-8d56-88ab2a95c250.jpg)
 
+<br>
 
 Here is the output when you run "trailer_checker.py show"  You can see the status of all trailers via the [CSV export](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) capability. 
 
