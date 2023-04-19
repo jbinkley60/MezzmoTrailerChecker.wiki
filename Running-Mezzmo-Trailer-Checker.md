@@ -41,6 +41,7 @@ Open a command window and run trailer_checker.py
 * When you run the trailer command the sync process is one of the first things the Mezzmo Trailer Checker does, to grab any new trailers which have been added to Mezzmo since the last time the tool was run.  
 * Run "trailer_checker.py check" after you have made manual changes to the trailer files     .
 
+<br>
 
 ### How to add local trailers
 
