@@ -1,4 +1,4 @@
-Last updated April 19, 2023
+Last updated April 20, 2023
 
 There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -48,8 +48,10 @@ Open a command window and run trailer_checker.py
 If you are a Mezzmo Kodi addon user or have read this Wiki, you will notice that the theme of almost everything is centered around making things easy to use and as automated as possible.  Adding local movie trailers with the Mezzmo Trailer Checker is no different.  It's a simple 3 step  process:
 
 1. Stop the Mezzmo server process and GUI
-2. Run the Mezzmo Trailer Checker tool with "trailer_checker.py trailer"
+2. Run the Mezzmo Trailer Checker tool with "trailer_checker.py trailer" or "trailer_checker.py trailer new"
 3. Restart the Mezzmo server process and GUI
+
+I run the "trailer_checker.py trailer new" command when I add new movies to Mezzmo.  This causes the tool to find the newest movies without local trailers, download them and added them to the Mezzmo database.  It's all automatic.  No more manually downloading trailers, cutting and pasting the names into Mezzmo and then moving them to the trailer folder.  The Mezzmo Trailer checker does it all.    
 
 Here's an example of running the tool against a single movie to see the tool in action.  First we look at the movie in Mezzmo where we see the movie is unlocked and only has You Tube trailers.
 
