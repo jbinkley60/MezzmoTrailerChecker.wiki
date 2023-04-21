@@ -57,6 +57,8 @@ Added command line options for checking / updating trailer resolution, size and 
 * Added checks for missing trailer files and trailer files with invalid names
 * Full detailed logfile
 * Full Trailer checker statistics
+* Command line backups of Mezzmo Trailer Checker database
+* User ability to clear trailer information by movie name or database number 
 
 
 <br>
