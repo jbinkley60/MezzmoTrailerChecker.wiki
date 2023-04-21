@@ -13,7 +13,14 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated April 17, 2023
+Updated April 21, 2023
+- v0.0.4 update released <br>
+Fixed minor bug where official trailers weren't always put at the top of the list when preferred official was set in the settings. <br>
+Fixed minor bug which was causing some of the bad trailer statuses to be overwritten to good during trailer check by movie function.  <br>
+Fixed minor bug which would cause Bad trailers to be readded to Mezzmo <br>
+Major performance improvement over version 0.0.3 when syncing with Mezzmo by modifying the trailer checker database indexes. <br>
+Added "show" command to provide a screen display of all trailers with errors. The status for all trailers can be seen with the "csv trailer" command. <br>
+
 - v0.0.3 update released -  The tool is now ready for broad testing<br>
 Fixed bug with unicode characters in ffmpeg output file when calculating duration during check function that would cause Trailer Checker to stop. <br>
 Added additional error checking for check function and a status display output for every 100 media file checks. <br>
@@ -21,17 +28,10 @@ Added checking for invalid trailer file names which ffmpeg cannot process.  Trai
 Added checking for missing trailer files which are in Mezzmo but are not found in the trailer folder. <br>
 Fixed issue where duplicate trailer entries could end up in mTrailer table after reordering due to user preferences causing Mezzmo trailer sequence renumbering and mTemp table not being cleared between movie trailer fetching. <br>  
 
-- v0.0.2 update released <br>
-Added checking to ensure ffmpeg, yt-dlp and the Mezzmo database files are found. <br>
-Added checking for trailer resolution and duration  <br>
-Added additional options including local trailers only, You Tube download limit, prefer local trailers, prefer official trailers and trailer checker option <br>
-Added command line options for checking / updating trailer resolution, size and duration, and statistics <br>
-- v0.0.1 initial alpha release
 
 **Potential Upcoming Features**  <br>
 * Add the ability to fetch trailers by movie name or list of names in a file
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
-* Add the ability to clear statuses in the tracker database (i.e. Bad, Long, All etc..) 
 
 
 ***
