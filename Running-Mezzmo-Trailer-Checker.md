@@ -1,4 +1,4 @@
-Last updated April 20, 2023
+Last updated April 21, 2023
 
 There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -18,10 +18,19 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | check new             | Updates and overwrites trailer duration, size and resolution fields in Checker database          |
 | stats                 | Generates summary statistics for trailers                                                        | 
 | show                  | Generates [a listing](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg) of all Mezzmo trailers with an error status                                  |                                                                                                
+| show name "movie"     | Displays trailer information for movie name (i.e. show name "Christmas Vacation" )               | 
+| show number 1215      | Displays trailer information for movie number (i.e. show number 1215)                            | 
+| clean name "movie"    | Clears trailer trailer information for movie name (i.e. clean name "Christmas Vacation" )        | 
+| clean number 1215     | Clears trailer database information for movie number (i.e. clean number 1215)                    | 
+| backup                | Creates a time stamped file name backup of the Mezzmo Trailer Checker database                   | 
 
 <br>
 
-**Example use**: trailer_checker.py sync
+**Example uses**: 
+
+trailer_checker.py sync <br>
+trailer_checker.py trailer new <br>
+trailer_checker.py show <br>
 
 <br>
     
@@ -42,6 +51,10 @@ Open a command window and run trailer_checker.py
 * Run "trailer_checker.py check" after you have made manual changes to the trailer files     .
 
 <br>
+
+
+***
+
 
 ### How to add local trailers
 
@@ -69,6 +82,10 @@ Lastly, I restart the Mezzmo server service and GUI.  Now I see the movie is loc
 The new local trailers are now ready for playback on the various Mezzmo Kodi and non-Kodi clients.
 
 <br>
+
+
+
+***
 
 
 ### Output and Logs
