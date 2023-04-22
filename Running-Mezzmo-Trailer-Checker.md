@@ -12,16 +12,18 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | sync                  | Syncs the Mezzmo Trailer Checker to the Mezzmo database without fetching any trailers.           |
 | trailer               | Runs the trailer checker normally starting with the first / oldest movie in the Mezzmo database. |
 | trailer new           | Runs the trailer checker normally starting with the newest movie in the Mezzmo database.         |
+| trailer name          | Runs trailer checker for movie name (i.e. trailer name "Christmas Vacation" )                    | 
+| trailer number        | Runs trailer checker for movie number (i.e. trailer number 1215)                                 | 
 | csv trailer           | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the trailer information in the Mezzmo Trailer Checker                    |
 | csv history           | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the history information in the Mezzmo Trailer Checker                    |
 | check                 | Updates missing trailer duration, size or resolution information in the Checker database         |
 | check new             | Updates and overwrites trailer duration, size and resolution fields in Checker database          |
 | stats                 | Generates summary statistics for trailers                                                        | 
 | show                  | Generates [a listing](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg) of all Mezzmo trailers with an error status                                  |                                                                                                
-| show name "movie"     | Displays trailer information for movie name (i.e. show name "Christmas Vacation" )               | 
-| show number 1215      | Displays trailer information for movie number (i.e. show number 1215)                            | 
-| clean name "movie"    | Clears trailer trailer information for movie name (i.e. clean name "Christmas Vacation" )        | 
-| clean number 1215     | Clears trailer database information for movie number (i.e. clean number 1215)                    | 
+| show name             | Displays trailer information for movie name (i.e. show name "Christmas Vacation" )               | 
+| show number           | Displays trailer information for movie number (i.e. show number 1215)                            | 
+| clean name            | Clears trailer trailer information for movie name (i.e. clean name "Christmas Vacation" )        | 
+| clean number          | Clears trailer database information for movie number (i.e. clean number 1215)                    | 
 | backup                | Creates a time stamped file name backup of the Mezzmo Trailer Checker database                   | 
 
 <br>
