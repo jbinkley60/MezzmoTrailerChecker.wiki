@@ -1,4 +1,4 @@
-Last updated April 21, 2023
+Last updated April 22, 2023
 
 There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -83,7 +83,41 @@ The new local trailers are now ready for playback on the various Mezzmo Kodi and
 
 <br>
 
+### Updating Local Trailers
 
+Another common task that the Mezzmo Trailer Checker helps make easier and automate is modifying or updating your Mezzmo local trailers.  In this example I run the "show" command to get a list of all movie with bad trailers.  
+
+![usage4](https://user-images.githubusercontent.com/63779136/233767164-8a20c3a5-828c-4746-b332-af09ef8e65f1.jpg)
+
+In this example I pick a movie to fix and look at it on Mezzmo in the movie properties tab..  
+
+![usage5](https://user-images.githubusercontent.com/63779136/233767165-b040463c-a8e9-44a9-9674-bb7acb6e536f.jpg)
+
+Then I run Mezzmo's "Get Online Video Metadata" feature which updates the trailers in Mezzmo with 4 new You Tube trailers..
+
+![usage6](https://user-images.githubusercontent.com/63779136/233767166-8e37bd8c-5c9c-43c5-b02f-3f30097bfecb.jpg)
+
+Next I clear the existing trailer information out of the Mezzmo Trailer checker database with the "clean name Jumper" command.
+
+![usage7](https://user-images.githubusercontent.com/63779136/233767371-ccc326b6-0597-4729-a24e-f12abad99f3a.jpg)
+
+The run the "trailer" command to instruct the Mezzmo Trailer Checker to download the 4 new You Tube trailers and make them local trailers. 
+
+![usage8](https://user-images.githubusercontent.com/63779136/233767372-68ee0390-24b5-492c-af31-8d6e2eb4c967.jpg)
+
+Lastly, I go back into the movie properties in Mezzmo and I see the movie locked and the local trailers now in the movie. I also notice that the 1080P Official trailer is first in the list, ahead of the official 360P official trailer.  
+
+![usage9](https://user-images.githubusercontent.com/63779136/233767373-78397356-1448-4f72-bbac-bee7da3df4a8.jpg)
+
+If you wanted to get rid of the 360P official trailer but keep everything else, the easy process would be:
+
+1. Delete the 360P official trailer in the Mezzmo movie properties
+2. Run the "clean name Jumper" command in the Mezzmo Trailer Checker
+3. Run the "sync" command in the Mezzmo Trailer Checker
+
+This is mostly the same as the example above except the "sync" command just updates the Mezzmo Trailer checker database whereas the "trailer" command does both a sync and downloads new local trailers.  Sync would be quicker and not increment your daily You Tube download totals.  
+
+<br>
 
 ***
 
