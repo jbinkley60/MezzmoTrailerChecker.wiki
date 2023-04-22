@@ -13,7 +13,20 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated April 21, 2023
+Updated April 22, 2023
+
+- v.0.0.6 update released <br>
+Added detection for trailer files where the video stream is missing or the resolution cannot properly be determined by ffmpeg. <br>
+Fixed minor bug which could cause a movie file viewed with "show name" to have it also cleaned from the Mezzmo Trailer Checker database. <br>
+Added the ability to fetch specific movie trailers by name or number <br>
+
+- v0.0.5 update released <br>
+Added # of files and storage consumed by the trailer folder to the stats output. <br>
+Fixed another minor bug which was causing Long and Invalid statuses to be changed to bad in the mTrailer table. <br>
+Fixed issue where after trimming extraneous You Tube characters in local trailer names, a duplicate trailer name might exist. <br> 
+Added the ability to delete trailers from the Mezzmo Trailer Checker database by movie name or number.  This is useful when you want to update trailers in Mezzmo and have the tracker learn/check them again. <br>
+Added backup command to create backups of the Mezzmo Trailer Checker database  <br> 
+
 - v0.0.4 update released <br>
 Fixed minor bug where official trailers weren't always put at the top of the list when preferred official was set in the settings. <br>
 Fixed minor bug which was causing some of the bad trailer statuses to be overwritten to good during trailer check by movie function.  <br>
@@ -21,16 +34,8 @@ Fixed minor bug which would cause Bad trailers to be readded to Mezzmo <br>
 Major performance improvement over version 0.0.3 when syncing with Mezzmo by modifying the trailer checker database indexes. <br>
 Added "show" command to provide a screen display of all trailers with errors. The status for all trailers can be seen with the "csv trailer" command. <br>
 
-- v0.0.3 update released -  The tool is now ready for broad testing<br>
-Fixed bug with unicode characters in ffmpeg output file when calculating duration during check function that would cause Trailer Checker to stop. <br>
-Added additional error checking for check function and a status display output for every 100 media file checks. <br>
-Added checking for invalid trailer file names which ffmpeg cannot process.  Trailer files which contain an &. These would be manually added trailers since the checker will automatically remove an & from a trailer file name. <br>
-Added checking for missing trailer files which are in Mezzmo but are not found in the trailer folder. <br>
-Fixed issue where duplicate trailer entries could end up in mTrailer table after reordering due to user preferences causing Mezzmo trailer sequence renumbering and mTemp table not being cleared between movie trailer fetching. <br>  
-
 
 **Potential Upcoming Features**  <br>
-* Add the ability to fetch trailers by movie name or list of names in a file
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
 
 
@@ -40,9 +45,12 @@ Fixed issue where duplicate trailer entries could end up in mTrailer table after
 ### Features
 
 * Read current You Tube movie trailer information from the Mezzmo database
+* Movie trailers can be fetched by newest, oldest, movie name or movie number
 * Track movies which have local trailers, which don't and last checked time
 * Download high quality trailers from You Tube for local playback with daily limit setting
 * Automatically normalize and trim the You Tube trailers names
+* Detect You Tube trailers which cannot be downloaded and marks them "Bad"
+* Automatically remove bad trailers from Mezzmo 
 * User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
 * Option to set the maximum duration of trailers
 * Automatically move trailers to designated location (i.e. NAS, local disk etc.)
