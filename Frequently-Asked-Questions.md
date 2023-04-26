@@ -33,7 +33,7 @@ Last updated April 26, 2023
 **A.**  While this situation isn't preferred, just run the Mezzmo Trailer Checker as normal and the database will be rebuilt from Mezzmo.  You will lose the download history and trailer check statuses but they will be rebuilt as you continue to run the Mezzmo Trailer Checker.  Losing the Mezzmo Trailer Checker database will not impact any of your trailer files or trailer information in Mezzmo <br> 
 
 **Q.**  I don't like the order of the local trailers in Mezzmo.  Can I manually change them or must the Mezzmo Trailer Checker do this ? <br>
-**A.**  You can manually update the trailer order in the Mezzmo properties window.  Once you have done that then run the trailer checker with the clean name or clean number command for the movie in which you reordered the trailers so that the Mezzmo Trailer Checker will have an updated listing of your changes. See this [wiki page](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#updating-local-trailers)for help.<br>
+**A.**  Yes, you can manually update the trailer order in the Mezzmo properties window.  Once you have done that then run the trailer checker with the clean name or clean number command for the movie in which you reordered the trailers so that the Mezzmo Trailer Checker will have an updated listing of your changes. See this [wiki page](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#updating-local-trailers)for help.<br>
 
   
 
