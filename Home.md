@@ -65,6 +65,7 @@ Added "show" command to provide a screen display of all trailers with errors. Th
 * Added checks for missing trailer files and trailer files with invalid names
 * Full detailed logfile
 * Full Trailer checker statistics
+* [CSV Export](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) of trailer information, checker history and movies in the Mezzmo Db without trailers.
 * Command line backups of Mezzmo Trailer Checker database
 * User ability to clear trailer information by movie name or database number 
 
