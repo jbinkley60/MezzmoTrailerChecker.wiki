@@ -19,8 +19,15 @@ Last updated April 26, 2023
 **Q.**  I am already running Kodi with a movie trailer tool.  Why do I need the Mezzmo Trailer Checker ? <br>
 **A.**  I believe the Mezzmo Trailer Checker is far superior to other solutions with its level of integration with Mezzmo, the features it provides (including downloading trailers, options for automatic reordering, automatic trailer availability validation, setting trailer limits etc..) and performance with using local trailers vs. Internet real time playback.  <br> 
 
-**Q.**  can I run the Mezzmo Trailer Checker with my existing Kodi trailer tool ? <br>
+**Q.**  Can I run the Mezzmo Trailer Checker with my existing Kodi trailer tool ? <br>
 **A.**  Yes, you should be able to with no problems.  The Mezzmo Trailer Checker does not integrate with Kodi directly.  That is handled by the Mezzmo Kodi addon.  [See here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/How-it-works-%3F) for more information on how the pieces fit together. <br>
+
+**Q.**  How much storage space do I need in my trailer folder to store local trailers ? <br>
+**A.**  There's no exact answer for this since it is a function of the maximum resolution, maximum trailer duration, number of trailers per movie and the number of movies in your Mezzmo database.  The [stats command](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/How-it-works-%3F#screen-output--stats) output will allow you to track the total amount of storage consumed and the average size of each trailer.  On my setup I average 25MB per trailer and just over 2 trailers per movie.  So if we assume 60MB per movie then 1,000 movies would consume about 60GB.  <br> 
+
+**Q.**  I have limited storage on my Kodi instances.  How much storage is needed for local trailers ? <br>
+**A.**  Almost none.  The only thing which gets written to Kodi for local trailers are a few bytes of data with the trailer URLs on Mezzmo.  This is another advantage of the Mezzmo / Kodi solution.  Mezzmo hosts artwork, trailers, movies and metadata all centrally.  The Mezzmo Kodi addon only writes what is absolutely necessary to the Kodi clients keeping them lean, fast and easier to maintain than other Kodi setups. <br>
+
 
 <br>
 
@@ -34,6 +41,12 @@ Last updated April 26, 2023
 
 **Q.**  I don't like the order of the local trailers in Mezzmo.  Can I manually change them or must the Mezzmo Trailer Checker do this ? <br>
 **A.**  Yes, you can manually update the trailer order in the Mezzmo properties window.  Once you have done that then run the trailer checker with the clean name or clean number command for the movie in which you reordered the trailers so that the Mezzmo Trailer Checker will have an updated listing of your changes. See this [wiki page](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#updating-local-trailers)for help.<br>
+
+**Q.**  I ran the Mezzmo Trailer Checker and it marked a trailers as Bad.  What does the mean and what do I do ? <br>
+**A.**  Trailers are marked bad when they cannot be downloaded.  Typically this means they are no longer available or the user account they were posted to in You Tube has been closed.  As for what to do there are two options.  If you are satisfied with the remaining trailers for the movie then you simply run the "clean name" or "clean number" command and the bad entry will be removed from the Mezzmo Trailer checker database.  If there are no other entries in the Mezzmo properties for the movie or you don't like the ones which are there (this can easily happen if you added a movie a long time ago to your Mezzmo database and trailers have changed) then you will want to do a Get Online Video Metadata within the Mezzmo properties and then follow the instructions here on how to properly sync with the Mezzmo Trailer Checker. <br>
+
+**Q.**  I ran the Mezzmo Trailer Checker and it marked a trailers as Long.  What does the mean and what do I do ? <br>
+**A.**  This is very similar to the bad question except Long means that the trailer was longer than the maximum duration setting in your [config file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).  This keeps from bloated long trailers and saves on trailer storage space.  The answer for what to do is the same as the bad question.  Either just clean the movie which has the long trailer or have Mezzmo pull down new trailers, like above <br>
 
   
 
