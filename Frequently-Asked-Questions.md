@@ -19,6 +19,9 @@ Last updated April 26, 2023
 **Q.**  I am already running Kodi with a movie trailer tool.  Why do I need the Mezzmo Trailer Checker ? <br>
 **A.**  I believe the Mezzmo Trailer Checker is far superior to other solutions with its level of integration with Mezzmo, the features it provides (including downloading trailers, options for automatic reordering, automatic trailer availability validation, setting trailer limits etc..) and performance with using local trailers vs. Internet real time playback.  <br> 
 
+**Q.**  can I run the Mezzmo Trailer Checker with my existing Kodi trailer tool ? <br>
+**A.**  Yes, you should be able to with no problems.  The Mezzmo Trailer Checker does not integrate with Kodi directly.  That is handled by the Mezzmo Kodi addon.  [See here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/How-it-works-%3F) for more information on how the pieces fit together. <br>
+
 <br>
 
 ### Running Mezzmo Trailer Checker  
