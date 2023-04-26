@@ -1,6 +1,6 @@
 ## Mezzmo Trailer Checker Overview
 
-Updated April 23, 2023
+Updated April 26, 2023
 
 [Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp)is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! The Mezzmo Trailer Checker is a tool designed to work with Mezzmo and the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) to enrich your viewing experience and make it much easier to manage local movie trailers.  
 
@@ -59,8 +59,9 @@ Each time you run the Mezzmo Trailer Checker with the trailer command, in additi
 Lastly, when you run the Mezzmo Trailer Checker with the stats command, you can see a current sets of statistics from the tracker database.
 
 
+![stats3](https://user-images.githubusercontent.com/63779136/234723931-e2c7b916-466b-4f42-904b-05e454d7f3fa.jpg)
 
-![stats2](https://user-images.githubusercontent.com/63779136/233878115-26225e90-0caa-4ccd-9ac7-3a1a782a6e6f.jpg)
+
 
 
 
