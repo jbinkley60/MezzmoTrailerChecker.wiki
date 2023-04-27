@@ -26,7 +26,13 @@ Last updated April 26, 2023
 **A.**  There's no exact answer for this since it is a function of the maximum resolution, maximum trailer duration, number of trailers per movie and the number of movies in your Mezzmo database.  The [stats command](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/How-it-works-%3F#screen-output--stats) output will allow you to track the total amount of storage consumed and the average size of each trailer.  On my setup I average 25MB per trailer and just over 2 trailers per movie.  So if we assume 60MB per movie then 1,000 movies would consume about 60GB.  <br> 
 
 **Q.**  I have limited storage on my Kodi instances.  How much storage is needed for local trailers ? <br>
-**A.**  Almost none.  The only thing which gets written to Kodi for local trailers are a few bytes of data with the trailer URLs on Mezzmo.  This is another advantage of the Mezzmo / Kodi solution.  Mezzmo hosts artwork, trailers, movies and metadata all centrally.  The Mezzmo Kodi addon only writes what is absolutely necessary to the Kodi clients keeping them lean, fast and easier to maintain than other Kodi setups. <br>
+**A.**  Almost none.  The only thing which gets written to Kodi for local trailers are a few bytes of data with the trailer URLs on Mezzmo.  Some trailer information is stored in the Kodi video database and the Mezzmo Kodi addon stores some additional information but the trailer files themselves stay on the Mezzmo server.   This is another advantage of the Mezzmo / Kodi solution.  Mezzmo hosts artwork, trailers, movies and metadata all centrally.  The Mezzmo Kodi addon only writes what is absolutely necessary to the Kodi clients keeping them lean, fast and easier to maintain than other Kodi setups. <br>
+
+**Q.**  When the Mezzmo Trailer checker updates the Mezzmo database, how fast do the clients see the changes ? <br>
+**A.**  For clients which access Mezzmo directly, they see the changes immediately.  This includes Kodi clients running in GUI mode.  For Kodi clients running in native mode, this will be dependent upon the [background sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) since that is used to replicate Mezzmo database information with the Kodi database. With Kodi you always have the option of doing an immediate sync, after making major changes to Mezzmo.  The process does a complete sync between Mezzmo and Kodi and is quick.<br> 
+
+**Q.**  Will the Mezzmo Trailer Checker be impacted by Kodi upgrades ? Or will it impact my Kodi upgrades ? <br>
+**A.**  No, to both.  Since the Mezzmo Trailer checker only reads / writes from Mezzmo and does not interface directly with Kodi.  The Mezzmo Kodi addon runs on Kodi and it has a seamless upgrade process across all Kodi versions.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades) for more details. <br>   
 
 
 <br>
@@ -47,6 +53,9 @@ Last updated April 26, 2023
 
 **Q.**  I ran the Mezzmo Trailer Checker and it marked a trailers as Long.  What does the mean and what do I do ? <br>
 **A.**  This is very similar to the bad question except Long means that the trailer was longer than the maximum duration setting in your [config file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).  This keeps from bloated long trailers and saves on trailer storage space.  The answer for what to do is the same as the bad question.  Either just clean the movie which has the long trailer or have Mezzmo pull down new trailers, like above <br>
+
+**Q.**  I ran the "CSV notrail" command to see which movies in my Mezzmo database don't have trailers.  I am seeing TV Shows in the CSV file.  Why are they showing up with no trailers  ? <br>
+**A.**  Most likely this is a category problem for he TV Shows in question within the Mezzmo database.  The database queries only look for Mezzmo database library items which have the category "Movie".  Check the items in question to ensure they don't have both TV Shows and Movie in the category.  When I first ran this report I found about 150 TV Show items out of 13,000 where I had to fix this in Mezzmo.  Fortunately Mezzmo provides the [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) feature which allowed me to fix this in a couple of minutes. <br>  
 
   
 
