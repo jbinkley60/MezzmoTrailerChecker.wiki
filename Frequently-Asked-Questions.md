@@ -35,7 +35,10 @@ Last updated April 27, 2023
 **A.**  For clients which access Mezzmo directly, they see the changes immediately.  This includes Kodi clients running in GUI mode.  For Kodi clients running in native mode, this will be dependent upon the [background sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync) since that is used to replicate Mezzmo database information with the Kodi database. With Kodi you always have the option of doing an immediate sync, after making major changes to Mezzmo.  The process does a complete sync between Mezzmo and Kodi and is quick.<br> 
 
 **Q.**  Will the Mezzmo Trailer Checker be impacted by Kodi upgrades ? Or will it impact my Kodi upgrades ? <br>
-**A.**  No, to both.  Since the Mezzmo Trailer checker only reads / writes from Mezzmo and does not interface directly with Kodi.  The Mezzmo Kodi addon runs on Kodi and it has a seamless upgrade process across all Kodi versions.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades) for more details. <br>   
+**A.**  No, to both.  Since the Mezzmo Trailer checker only reads / writes from Mezzmo and does not interface directly with Kodi.  The Mezzmo Kodi addon runs on Kodi and it has a seamless upgrade process across all Kodi versions.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades) for more details. <br>  
+
+**Q.**  Do I need the Kodi You Tube addon or anything else to play You Tube or local trailers ? <br>
+**A.**  No. In keeping with the design goal for Mezzmo and the Mezzmo Kodi addon, nothing external is needed. The downloading of You Tube trailers is handled by either Mezzmo or the Mezzmo Trailer Checker.  Mezzmo then hosts the URL, which Kodi (and other clients) see as a normal Mezzmo URL to a video file or You Tube trailer URL.  <br>  
 
 
 <br>
