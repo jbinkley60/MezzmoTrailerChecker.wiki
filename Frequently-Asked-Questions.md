@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated April 26, 2023
+Last updated April 27, 2023
 
 ### Features and Functionality
 
@@ -14,10 +14,13 @@ Last updated April 26, 2023
 **A.**  Conceptually the Mezzmo Trailer Checker could be run on Linux but the enclosed binaries are just for Microsoft Windows and some of the Python code is specific to a Windows environment.  While it is technically possible, running on Linux isn't supported. <br>
 
 **Q.**  I want to store my trailers on my NAS.  is that possible ? <br>
-**A.**  Yes, it is possible as long as you have assigned drive letters in Microsoft Windows on both the machine running the Mezzmo Trailer Checker and Mezzmo have been assigned.  Raw share names like:  \\\MyNAS\Trailers isn't supported. <br>
+**A.**  Yes, it is possible as long as you have assigned drive letters to your NAS trailer location in Microsoft Windows on both the machine running the Mezzmo Trailer Checker and Mezzmo have been assigned.  Raw share names like:  \\\MyNAS\Trailers isn't supported. <br>
+
+**Q.**  Can I host local trailers on a web server instead of a file share ? <br>
+**A.**  Technically, yes.  Mezzmo will support local trailers on a local web server.  However, the Mezzmo Trailer Checker is currently written for hosting trailers on a file share with a drive letter.  If there is enough interest in hosting trailers on a local web server, I can look into the coding required and what functionality might be lost with this method.  <br>
 
 **Q.**  I am already running Kodi with a movie trailer tool.  Why do I need the Mezzmo Trailer Checker ? <br>
-**A.**  I believe the Mezzmo Trailer Checker is far superior to other solutions with its level of integration with Mezzmo, the features it provides (including downloading trailers, options for automatic reordering, automatic trailer availability validation, setting trailer limits etc..) and performance with using local trailers vs. Internet real time playback.  <br> 
+**A.**  I believe the Mezzmo Trailer Checker is far superior to other solutions with its level of integration with Mezzmo and Kodi, [the features](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki#features) it provides (including downloading trailers, options for automatic reordering, automatic trailer availability validation, setting trailer limits etc..), automation \ ease of support and performance with using local trailers vs. Internet real time playback.  <br> 
 
 **Q.**  Can I run the Mezzmo Trailer Checker with my existing Kodi trailer tool ? <br>
 **A.**  Yes, you should be able to with no problems.  The Mezzmo Trailer Checker does not integrate with Kodi directly.  That is handled by the Mezzmo Kodi addon.  [See here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/How-it-works-%3F) for more information on how the pieces fit together. <br>
