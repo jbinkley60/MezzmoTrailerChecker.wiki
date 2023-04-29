@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated April 27, 2023
+Last updated April 29, 2023
 
 ### Features and Functionality
 
@@ -63,7 +63,14 @@ Last updated April 27, 2023
 **Q.**  I ran the "CSV notrail" command to see which movies in my Mezzmo database don't have trailers.  I am seeing TV Shows in the CSV file.  Why are they showing up with no trailers  ? <br>
 **A.**  Most likely this is a category problem for the TV Shows in question within the Mezzmo database.  The database queries only look for Mezzmo database library items which have the category "Movie".  Check the items in question to ensure they don't have both TV Shows and Movie in the category.  When I first ran this report I found about 150 TV Show items out of 13,000 where I had to fix this in Mezzmo.  Fortunately Mezzmo provides the [multi-select](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Managing-Your-Library#multi-selecting--bulk-changes) feature which allowed me to fix this in a couple of minutes. <br>  
 
-  
+**Q.**  I am trying to edit the trailers for a movie with Mezzmo Properties but when I run the "clean" and then the "trailer" commands I get a message "Skipping movie, local trailers found".  What am I doing wrong ? <br>
+**A.**  This message means that the Mezzmo Trailer Checker has found local trailers in your Mezzmo Properties so it will not attempt to download new ones.  To download new trailers the Mezzmo Trailer Checker need to only find You Tube trailers in the Mezzmo database for a given movie.  You can remove the local trailer entries from the movie (i.e. save them out to Notepad or similar), run the "trailer" command then look in Mezzmo Properties to ensure the local trailers you saved have been downloaded again.  If not, you can paste them back in from Notepad.
+
+    
+
+
+
+ 
 
 
 
