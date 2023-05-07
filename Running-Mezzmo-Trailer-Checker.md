@@ -1,4 +1,4 @@
-Last updated April 26, 2023
+Last updated May 7, 2023
 
 There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -51,7 +51,8 @@ Open a command window and run trailer_checker.py
 **Notes**
 * The sync command is only suggested as the first step when running the Mezzmo Trailer Checker for the first time.  This step will ensure the tool can connect to your Mezzmo database server, get current trailer information and import the data into the Mezzmo Trailer checker prior to attempting to download trailers.
 * When you run the trailer command the sync process is one of the first things the Mezzmo Trailer Checker does, to grab any new trailers which have been added to Mezzmo since the last time the tool was run.  
-* Run "trailer_checker.py check" after you have made manual changes to the trailer files     .
+* Run "trailer_checker.py check" after you have made manual changes to the trailer files.
+* A "check new" can take awhile since it will check every local trailer in your trailer folder.  It will also identify any that are missing and will provide a status after every 100 trailers it checks. 
 
 <br>
 
