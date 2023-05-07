@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated April 30, 2023
+Last updated May 7, 2023
 
 ### Features and Functionality
 
@@ -38,7 +38,10 @@ Last updated April 30, 2023
 **A.**  No, to both.  Since the Mezzmo Trailer checker only reads / writes from Mezzmo and does not interface directly with Kodi.  The Mezzmo Kodi addon runs on Kodi and it has a seamless upgrade process across all Kodi versions.  [See here](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#managing-kodi-upgrades) for more details. <br>  
 
 **Q.**  Do I need the Kodi You Tube addon or anything else to play You Tube or local trailers ? <br>
-**A.**  No. In keeping with the design goal for Mezzmo and the Mezzmo Kodi addon, nothing external is needed. The downloading of You Tube trailers is handled by either Mezzmo or the Mezzmo Trailer Checker.  Mezzmo then hosts the URL, which Kodi (and other clients) see as a normal Mezzmo URL to a video file or You Tube trailer URL.  <br>  
+**A.**  No. In keeping with the design goal for Mezzmo and the Mezzmo Kodi addon, nothing external is needed. The downloading of You Tube trailers is handled by either Mezzmo or the Mezzmo Trailer Checker.  Mezzmo then hosts the URL, which Kodi (and other clients) see as a normal Mezzmo URL to a video file or You Tube trailer URL.  <br>
+
+**Q.**  Can the Mezzmo Trailer checker find movie trailers on You Tube and add them to Mezzmo ? <br>
+**A.**  Currently, No.  The Mezzmo Trailer checker is designed to validate the Mezzmo trailer URLs and download local copies.  The ability to find  them on You Tube might be a future feature for the Mezzmo Trailer checker. <br>  
 
 
 <br>
@@ -46,7 +49,7 @@ Last updated April 30, 2023
 ### Running Mezzmo Trailer Checker  
 
 **Q.**  Why are so many of my You Tube trailers showing up marked 'Bad" ? <br>
-**A.**  That is one of the primary reasons and benefits for the Mezzmo Trailer Checker.  Trailers are hosted on You Tube and You Tub videos are always changing.  You may have added a video to Mezzmo years ago and at that time the You Tube videos may have been good but now they are gone.  Also Mezzmo doesn't actually check the video to see if it is accessible.  The Mezzmo Trailer Checker solves both problems.  It ensures the trailer is good and makes a local copy for you, which will always be available.  Not to mention the trailers may be of higher quality and should play faster and much more reliably. <br>     
+**A.**  That is one of the primary reasons and benefits for the Mezzmo Trailer Checker.  Trailers are hosted on You Tube and You Tub videos are always changing.  You may have added a video to Mezzmo years ago and at that time the You Tube videos may have been good but now they are gone.  Also Mezzmo doesn't actually check the video to see if it is accessible when it adds the trailer to the Mezzmo library.  So you end up finding it at playback time, which is less than ideal.  The Mezzmo Trailer Checker solves both problems.  It ensures the trailer is good and makes a local copy for you, which will always be available.  Not to mention the trailers may be of higher quality and should play faster and much more reliably. <br>     
 
 **Q.**  When I run the Mezzmo Trailer Checker with the trailer command, how do I stop it from hanging after downloading the trailers for a movie ? <br>
 **A.**  The most likely cause is that the Mezzmo GUI and/or Mezzmo server service are still running.  The Mezzmo database is limited to one application writing at a time.  Shut down the Mezzmo sever service and Mezzmo GUI and try again.  <br>
