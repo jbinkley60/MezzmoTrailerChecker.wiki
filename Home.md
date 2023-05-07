@@ -13,7 +13,20 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated April 22, 2023
+Updated May 7, 2023
+
+- v0.0.8 update released <br>
+
+Improved trailer file naming for You Tube trailers with very short names filled with odd characters. <br>
+Fixed command line error if the first argument was invalid.  Now the help screen will appear vs. a Python error. <br>
+
+- v0.0.7 update released <br>
+
+Improved trailer file name dupe checking when a movie has many trailers with the same name after trimming extraneous You Tube characters. <br>
+Added average trailer file size calculation to the stats output <br>
+Added "CSV notrail" command to generate a listing of all movies in the Mezzmo database which have no trailers. <br>
+Increased movies per fetch maximum to 50 per run and You Tube trailer fetches per day to 400. <br>
+Code cleanup and additional Python level error checking <br>
 
 - v.0.0.6 update released <br>
 Added detection for trailer files where the video stream is missing or the resolution cannot properly be determined by ffmpeg. <br>
@@ -26,13 +39,6 @@ Fixed another minor bug which was causing Long and Invalid statuses to be change
 Fixed issue where after trimming extraneous You Tube characters in local trailer names, a duplicate trailer name might exist. <br> 
 Added the ability to delete trailers from the Mezzmo Trailer Checker database by movie name or number.  This is useful when you want to update trailers in Mezzmo and have the tracker learn/check them again. <br>
 Added backup command to create backups of the Mezzmo Trailer Checker database  <br> 
-
-- v0.0.4 update released <br>
-Fixed minor bug where official trailers weren't always put at the top of the list when preferred official was set in the settings. <br>
-Fixed minor bug which was causing some of the bad trailer statuses to be overwritten to good during trailer check by movie function.  <br>
-Fixed minor bug which would cause Bad trailers to be readded to Mezzmo <br>
-Major performance improvement over version 0.0.3 when syncing with Mezzmo by modifying the trailer checker database indexes. <br>
-Added "show" command to provide a screen display of all trailers with errors. The status for all trailers can be seen with the "csv trailer" command. <br>
 
 
 **Potential Upcoming Features**  <br>
