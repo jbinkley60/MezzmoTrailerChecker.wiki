@@ -16,12 +16,10 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 Updated May 7, 2023
 
 - v0.0.8 update released <br>
-
 Improved trailer file naming for You Tube trailers with very short names filled with odd characters. <br>
 Fixed command line error if the first argument was invalid.  Now the help screen will appear vs. a Python error. <br>
 
 - v0.0.7 update released <br>
-
 Improved trailer file name dupe checking when a movie has many trailers with the same name after trimming extraneous You Tube characters. <br>
 Added average trailer file size calculation to the stats output <br>
 Added "CSV notrail" command to generate a listing of all movies in the Mezzmo database which have no trailers. <br>
