@@ -1,6 +1,6 @@
 ### CSV Data Export
 
-Last updated April 26, 2023
+Last updated May 19, 2023
 
 The Mezzmo Trailer Checker Kodi Addon maintains a database on Mezzmo trailers and movies, a status on when the last time they were checked for local trailers, local trailer information and more.  The local trailer information is updated when new trailers are downloaded or new trailers and movies are added to Mezzmo. The local trailer information includes when it was added to the database, the local trailer name matched to the You Tube name,  trailer file size, trailer file size, trailer duration and more.  The checker database also contains a history file which tracks trailer changes over time.  Lastly, it can create a report of any movie in the Mezzmo database which doesn't have a trailer.  This can be handy for cleaning up your Mezzmo database.
 
@@ -29,7 +29,7 @@ Here are the fields in the three CSV files: <br>
 | tr_size               | Trailer file size in bytes                                                                 |
 | trStatus		| Current status of the trailer in the Checker Database.  See below                          |
 | trDuration		| Length of trailer in seconds                                                               |
-| var1                  | Future use                                                                                 |
+| var1                  | Local trailer frame rate.  NULL for You Tube trailers                                      |
 | var2                  | Future use                                                                                 |
 | var3                  | Future use                                                                                 |
 | var4                  | Future use                                                                                 |
