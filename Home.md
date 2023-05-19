@@ -13,7 +13,7 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated May 7, 2023
+Updated May 19, 2023
 
 - v0.0.8 update released <br>
 Improved trailer file naming for You Tube trailers with very short names filled with odd characters. <br>
@@ -65,6 +65,8 @@ Added backup command to create backups of the Mezzmo Trailer Checker database  <
 * Option to prefer official trailers
 * Option for local trailers only
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
+* Option to adjust / standardize trailer frame rates  - **New**
+* Option to adjust trailer audio level  - **New** 
 * Check feature to update trailer size, resolution and duration after manual trailer changes
 * Added checks for missing trailer files and trailer files with invalid names
 * Full detailed logfile
