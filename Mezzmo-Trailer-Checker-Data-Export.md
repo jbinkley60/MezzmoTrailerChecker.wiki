@@ -22,8 +22,8 @@ Here are the fields in the three CSV files: <br>
 | extras_ID             | The trailer order number for this movie                                                    |
 | extras_FileID		| The Mezzmo file number which corresponds to the movie this trailer is associated with      |
 | extras_TypeUID        | Mezzmo number which corresponds to the trailer format                                      |
-| extras_file           | The Mezzmo file name for this trailer                                                      |           
-| mgofile_lock          | Mezzmo lock value for this movie 0 = unlocked 1 = locked                                   |                               
+| extras_file           | The Mezzmo file name for this trailer                                                      |
+| mgofile_lock          | Mezzmo lock value for this movie 0 = unlocked 1 = locked                                   |
 | lastchecked		| Last time this trailer was checked or the associated data was updated                      |
 | tr_resol              | Trailer resolution:  360, 480, 720 or 1080P                                                |
 | tr_size               | Trailer file size in bytes                                                                 |
@@ -57,8 +57,8 @@ Here are the fields in the three CSV files: <br>
 | extras_ID             | The trailer order number for this movie                                                    |
 | extras_FileID		| The Mezzmo file number which corresponds to the movie this trailer is associated with      |
 | extras_TypeUID        | Mezzmo number which corresponds to the trailer format                                      |
-| extras_file           | The Mezzmo file name for this trailer                                                      |           
-| mgofile_lock          | Mezzmo lock value for this movie 0 = unlocked 1 = locked                                   |                               
+| extras_file           | The Mezzmo file name for this trailer                                                      |
+| mgofile_lock          | Mezzmo lock value for this movie 0 = unlocked 1 = locked                                   |
 | tr_res                | Trailer resolution:  360, 480, 720 or 1080P                                                |
 | tr_size               | Trailer file size in bytes                                                                 |
 | newfile               | Downloaded You Tube trailer name without path                                              |
