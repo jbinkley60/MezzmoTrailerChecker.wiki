@@ -1,4 +1,4 @@
-Last updated May 7, 2023
+Last updated May 19, 2023
 
 There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -18,8 +18,9 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | csv history           | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the history information in the Mezzmo Trailer Checker
 | csv notrail           | Creates a CSV file with a listing of all movies in the Mezzmo database with no trailers          |
 | check                 | Updates missing trailer duration, size or resolution information in the Checker database         |
-| check new             | Updates and overwrites trailer duration, size and resolution fields in Checker database          |
+| check new             | Updates and overwrites trailer duration, size, resolution and frame rate fields in Checker database          |
 | stats                 | Generates summary statistics for trailers                                                        | 
+| stats frame           | Generates frame rate summary statistics for local trailers                                       | 
 | show                  | Generates [a listing](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg) of all Mezzmo trailers with an error status                                  |                                                                                                
 | show name             | Displays trailer information for movie name (i.e. show name "Christmas Vacation" )               | 
 | show number           | Displays trailer information for movie number (i.e. show number 1215)                            | 
