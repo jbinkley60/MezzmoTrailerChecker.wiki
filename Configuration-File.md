@@ -1,4 +1,4 @@
-Last updated April 16, 2023
+Last updated May 19, 2023
 
 <br>
 
@@ -13,7 +13,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | u:\trailers\          | This is the local path from the PC running the Mezzmo Trailer Checker to your trailer      |
 |                       | folder where trailers will be stored                                                       |
 | e:\trailers\          | This is the trailer storage location from your Mezzmo server so it can find them           |
-| 10                    | Number of movies to fetch trailers (1-20)                                                  |
+| 10                    | Number of movies to fetch trailers (1-20 recommended, 50 Max)                              |
 | 10			| Number of local trailers per movie (1-20)                                                  |
 | 1080			| Maximum resolution (1080, 720 or 480) of local trailers to be fetched                      |
 | 240                   | Maximum duration of trailer to download in seconds (180-300 recommended)                   |           
@@ -24,7 +24,11 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | No			| Local trailers only (If Yes, removes You Tube URL trailers once trailers are downloaded)   |
 | logfile.txt		| Location of detailed logfile                                                               |
 | 10000                 | Number of movies during check (max 10000)                                                  |
-| 200                   | Daily You Tube download limit (recommended not to change)                                  |
+| 200                   | Daily You Tube download limit (recommended not to change. 400 max)                         |
+| 23.976                | Trailer frame rate (0, 23.976, 24, 25, 30, 50) - Default is 23.976 0 - do nothing          |
+| Yes                   | Keep original trailer backup copy when adjusting frame rate or audio level                 |
+| 100                   | Trailer volume level adjustment.  30%-200% - Default is 100 for no changes.                |
+
 
 **Notes**
 
