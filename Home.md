@@ -13,7 +13,16 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated May 19, 2023
+Updated May 20, 2023
+
+- v0.0.9 update released <br>
+Added statistics for count of movies with local trailers and those with no movie trailers in Mezzmo. <br>
+Added trailer fps check to add trailer frame rate to trailer checker database. <br>
+Fixed bug where a check new would continually check the same trailers vs. checking the oldest last checked trailers. <br>
+Fixed minor bug where check new would not check a local trailer with "youtube" trailer in the file name. <br>
+Added the ability to automatically adjust / standardize local trailer frame rates and audio levels as new local trailers are fetched with  a backup option to retain the original unmodified local trailer.  <br>
+Added on demand feature to adjust frame rate and audio levels by trailer frame rate, movie number or a range of movies by number. <br>
+Added frame rate statistics display. <br>
 
 - v0.0.8 update released <br>
 Improved trailer file naming for You Tube trailers with very short names filled with odd characters. <br>
@@ -30,13 +39,6 @@ Code cleanup and additional Python level error checking <br>
 Added detection for trailer files where the video stream is missing or the resolution cannot properly be determined by ffmpeg. <br>
 Fixed minor bug which could cause a movie file viewed with "show name" to have it also cleaned from the Mezzmo Trailer Checker database. <br>
 Added the ability to fetch specific movie trailers by name or number <br>
-
-- v0.0.5 update released <br>
-Added # of files and storage consumed by the trailer folder to the stats output. <br>
-Fixed another minor bug which was causing Long and Invalid statuses to be changed to bad in the mTrailer table. <br>
-Fixed issue where after trimming extraneous You Tube characters in local trailer names, a duplicate trailer name might exist. <br> 
-Added the ability to delete trailers from the Mezzmo Trailer Checker database by movie name or number.  This is useful when you want to update trailers in Mezzmo and have the tracker learn/check them again. <br>
-Added backup command to create backups of the Mezzmo Trailer Checker database  <br> 
 
 
 **Potential Upcoming Features**  <br>
@@ -65,8 +67,8 @@ Added backup command to create backups of the Mezzmo Trailer Checker database  <
 * Option to prefer official trailers
 * Option for local trailers only
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
-* Option to adjust / standardize trailer frame rates  - **New**
-* Option to adjust trailer audio level  - **New** 
+* Option to [automatically adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) / standardize trailer frame rates  - **New**
+* Option to [adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) trailer audio level  - **New** 
 * Check feature to update trailer size, resolution and duration after manual trailer changes
 * Added checks for missing trailer files and trailer files with invalid names
 * Full detailed logfile
