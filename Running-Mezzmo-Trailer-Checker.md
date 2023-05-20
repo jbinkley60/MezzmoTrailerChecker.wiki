@@ -192,9 +192,9 @@ Example on demand adjustments:
 |                       | adjusted to the configuration file setting                                                       |
 | adjust number 1000    | This will adjust all trailers in the database for movie number 1000 which have a frame rate      |
 |                       | which doesn't match the configuration file frame setting to be adjusted.  If the trailer frame   |
-|                       | frame matches then the trailer will be skipped, unless the audio level setting is something      |
+|                       | rate matches then the trailer will be skipped, unless the audio level setting is something       |
 |                       | than 100, in which case just the audio will be adjusted. If the trailer frame rate doesn't match |
-|                       | and the audio level is not 100 both the frame rate and audio levels will be adjusted.            |                                        
+|                       | and the audio level is not 100 both the frame rate and audio level will be adjusted.             |                                        
 | adjust number 1 100   | This is the same as adjust number above except it will adjust all movie trailers beginning with  |
 |                       | with movie number 1 through movie number 100.                                                    | 
 
