@@ -1,4 +1,4 @@
-Last updated May 19, 2023
+Last updated May 20, 2023
 
 There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -19,6 +19,8 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | csv notrail           | Creates a CSV file with a listing of all movies in the Mezzmo database with no trailers          |
 | check                 | Updates missing trailer duration, size or resolution information in the Checker database         |
 | check new             | Updates and overwrites trailer duration, size, resolution and frame rate fields in Checker database          |
+| adjust frame          | Adjust trailers by current frame rate (i.e. adjust frame 25)                                     |
+| adjust number         | Adjust trailers by movie number or range (i.e. adjust movie 1 or adjust movie 1 10)              | 
 | stats                 | Generates summary statistics for trailers                                                        | 
 | stats frame           | Generates frame rate summary statistics for local trailers                                       | 
 | show                  | Generates [a listing](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg) of all Mezzmo trailers with an error status                                  |                                                                                                
@@ -150,6 +152,54 @@ Here is the output when you run "trailer_checker.py show"  You can see the statu
 
 
 Additional logging enhancements will be added in upcoming releases of the tool.
+
+<br>
+
+***
+
+
+### Adjusting Trailers
+
+One of the problems with You Tube trailers is a lack of consistency on trailer frame rates and volume.  The Mezzmo Trailer Checker provides two ways to help address the problem for a more consistent viewing experience.  Both options are based upon 3 settings in the [configuration file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).
+
+| Setting Option        |                         Definition and proper usage                                        |
+|-----------------------|--------------------------------------------------------------------------------------------|
+| 23.976                | Trailer frame rate (0, 23.976, 24, 25, 30, 50) - Default is 23.976 0 - do nothing          |
+| Yes                   | Keep original trailer backup copy when adjusting frame rate or audio level                 |
+| 100                   | Trailer volume level adjustment.  30%-200% - Default is 100 for no changes.                |  
+
+When the Frame rate is set to something other than 0 (0 means do not adjust the frame rate of the downloaded trailer) or if the audio level is set to something other than 100, the Mezzmo Trailer Checker will adjust the downloaded trailer to match the frame rate and/or audio level setting.  If you have the backup option set the Mezzmo Trailer Checker will keep a copy of the originally downloaded trailer in a folder called backup located in your local trailer folder.  This way if you don't like the adjusted trailer you can simply copy the original trailer from the backup folder to the local trailer folder without downloading it again.  I highly suggest leaving the frame rate set to 23.976.  In my downloading of local trailers I have seen 60+ frame rates from You Tube, which can cause sync issues when playing [Mezzmo Movie Previews](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#mezzmo-movie-previews) and a set of movie previews have differing frame rates. 
+
+The second way to adjust trailers is on demand with a few commands    
+
+|       Command         |                   Function                                                                       |
+|-----------------------|--------------------------------------------------------------------------------------------------|
+| csv trailer           | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the trailer information in the Mezzmo Trailer Checker    |  
+| check new             | Updates and overwrites trailer duration, size, resolution and frame rate fields in Checker database          |
+| adjust frame          | Adjust trailers by current frame rate (i.e. adjust frame 25)                                     |
+| adjust number         | Adjust trailers by movie number or range (i.e. adjust movie 1 or adjust movie 1 10)              | 
+
+If you have previously downloaded local trailers where you didn't adjust the trailers but want to now or you've added your own local trailers from another source and you now want to adjust them, the Mezzmo Trailer checker provides the ability to adjust on demand. The settings above work the same way.  The adjustments will be made based upon the frame rate and audio level configuration file settings.  Before doing manual on demand adjustments I suggest running the **check new** command to update the frame rate values in your Mezzmo Checker database and then the **csv trailer** command to output the results to a CSV spreadsheet to see the results.  You can also run the **stats frame** command to see them on the screen.    
+
+Once you have run these commands and have the config file set to how you want, you are ready to do on demand trailer adjustments.  Up to 50 trailers at a time can be adjusted.  
+
+Example on demand adjustments:
+
+|       Command         |                   Function                                                                       |
+|-----------------------|--------------------------------------------------------------------------------------------------|
+| adjust frame 25       | This will adjust all trailers in the database which have a frame rate of 25 to the frame rate    |
+|                       | setting in the configuration file. If the audio setting is not 100, the audio level will also be |
+|                       | adjusted to the configuration file setting                                                       |
+| adjust number 1000    | This will adjust all trailers in the database for movie number 1000 which have a frame rate      |
+|                       | which doesn't match the configuration file frame setting to be adjusted.  If the trailer frame   |
+|                       | frame matches then the trailer will be skipped, unless the audio level setting is something      |
+|                       | than 100, in which case just the audio will be adjusted. If the trailer frame rate doesn't match |
+|                       | and the audio level is not 100 both the frame rate and audio levels will be adjusted.            |                                        
+| adjust number 1 100   | This is the same as adjust number above except it will adjust all movie trailers beginning with  |
+|                       | with movie number 1 through movie number 100.                                                    | 
+
+
+**Note -** if you request more than 50 the Mezzmo Trailer Checker will adjust the first 50 which match your requested criteria.  If you want to do more than the 50 just run the command again and the Mezzmo Trailer checker will do the next 50. 
 
 <br>
 <br>
