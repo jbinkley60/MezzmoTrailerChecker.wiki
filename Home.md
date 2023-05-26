@@ -13,7 +13,11 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated May 20, 2023
+Updated May 26, 2023
+
+- v0.0.10 update released <br>
+Added hardware encoding support for nVidia to speed up converting trailers <br>
+Fixed minor bug introduced with v0.0.9 which would cause long trailers to go through frame rate adjustments and be copied into the trailer folder vs. being discarded. <br>
 
 - v0.0.9 update released <br>
 Added statistics for count of movies with local trailers and those with no movie trailers in Mezzmo. <br>
@@ -35,14 +39,10 @@ Added "CSV notrail" command to generate a listing of all movies in the Mezzmo da
 Increased movies per fetch maximum to 50 per run and You Tube trailer fetches per day to 400. <br>
 Code cleanup and additional Python level error checking <br>
 
-- v.0.0.6 update released <br>
-Added detection for trailer files where the video stream is missing or the resolution cannot properly be determined by ffmpeg. <br>
-Fixed minor bug which could cause a movie file viewed with "show name" to have it also cleaned from the Mezzmo Trailer Checker database. <br>
-Added the ability to fetch specific movie trailers by name or number <br>
-
 
 **Potential Upcoming Features**  <br>
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
+* Identify / remove local trailers from trailer folder which are not in Mezzmo 
 
 
 ***
@@ -67,8 +67,9 @@ Added the ability to fetch specific movie trailers by name or number <br>
 * Option to prefer official trailers
 * Option for local trailers only
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
-* Option to [automatically adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) / standardize trailer frame rates  - **New**
-* Option to [adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) trailer audio level  - **New** 
+* Option to [automatically adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) / standardize trailer frame rates
+* Option to [adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) trailer audio level  
+* Hardware encoding acceleration to improve speed  - **New**
 * Check feature to update trailer size, resolution and duration after manual trailer changes
 * Added checks for missing trailer files and trailer files with invalid names
 * Full detailed logfile
