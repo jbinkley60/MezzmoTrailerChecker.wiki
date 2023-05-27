@@ -6,14 +6,14 @@
 
 [Mezzmo Windows](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible media server that lets you stream all your media (videos, music and photos) to your devices and web inside your home and outside your home. Install it onto your PC or laptop and start streaming all your files in minutes!  
 
-The Mezzmo Trailer Checker is a tool designed to help you manage the [local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers) capabilities of Mezzmo.  This tool communicates with your Mezzmo server, determines which movies have local trailers, downloads missing local trailers and will update the Mezzmo database with new local trailers.  Powerful Kodi addons like the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) will then sync the new trailer information to all Kodi clients via its [sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync).  
+The Mezzmo Trailer Checker is a tool designed to help you manage the [local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#local-movie-trailers) capabilities of Mezzmo.  This tool communicates with your Mezzmo server, determines which movies have local trailers, downloads missing local trailers and will update the Mezzmo database with new local trailers.  Powerful Kodi addons like the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) will then sync the new trailer information to all Kodi clients via its [sync process](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/How-it-works-%3F#mezzmo-background-sync).  Now you can centrally manage your local movie trailers without the hassle of managing them on each Kodi client, as well as the redundant storage required for these other types of solutions.  With the Mezzmo Trailer Checker you simply add the movie to your Mezzmo library, run the Mezzmo Trailer Checker tool with the "trailer" command and everything else is automatic.  
 
 
 ***
 
 ### What's New ?
 
-Updated May 26, 2023
+Updated May 27, 2023
 
 - v0.0.10 update released <br>
 Added hardware encoding support for nVidia to speed up converting trailers <br>
@@ -42,7 +42,8 @@ Code cleanup and additional Python level error checking <br>
 
 **Potential Upcoming Features**  <br>
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
-* Identify / remove local trailers from trailer folder which are not in Mezzmo 
+* Identify / remove local trailers from trailer folder which are not in Mezzmo
+* Add support for IMDB local trailers 
 
 
 ***
