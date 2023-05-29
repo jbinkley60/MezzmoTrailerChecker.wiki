@@ -26,10 +26,10 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | show                  | Generates [a listing](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg) of all Mezzmo trailers with an error status                                  |                                                                                                
 | show name             | Displays trailer information for movie name (i.e. show name "Christmas Vacation" )               | 
 | show number           | Displays trailer information for movie number (i.e. show number 1215)                            | 
-| show files            | Display orphaned trailer files which do not have a Mezzmo database trailer entry                 | 
+| show files            | Displays orphaned local trailer files which do not have a Mezzmo database trailer entry          | 
 | clean name            | Clears trailer trailer information for movie name (i.e. clean name "Christmas Vacation" )        | 
 | clean number          | Clears trailer database information for movie number (i.e. clean number 1215)                    | 
-| clean  files          | Deletes orphaned trailer files which do not have a Mezzmo database trailer entry                 | 
+| clean  files          | Deletes orphaned local trailer files which do not have a Mezzmo database trailer entry           | 
 | backup                | Creates a time stamped file name backup of the Mezzmo Trailer Checker database                   | 
 
 <br>
