@@ -73,6 +73,7 @@ Code cleanup and additional Python level error checking <br>
 * Hardware encoding acceleration to improve speed  - **New**
 * Check feature to update trailer size, resolution and duration after manual trailer changes
 * Added checks for missing trailer files and trailer files with invalid names
+* Show and delete orphaned local trailer files with do not have a Mezzmo database trailer entry - **Mew**
 * Full detailed logfile
 * Full Trailer checker statistics
 * [CSV Export](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) of trailer information, checker history and movies in the Mezzmo Db without trailers.
