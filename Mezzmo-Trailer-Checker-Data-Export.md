@@ -1,6 +1,6 @@
 ### CSV Data Export
 
-Last updated May 19, 2023
+Last updated May 30, 2023
 
 The Mezzmo Trailer Checker Kodi Addon maintains a database on Mezzmo trailers and movies, a status on when the last time they were checked for local trailers, local trailer information and more.  The local trailer information is updated when new trailers are downloaded or new trailers and movies are added to Mezzmo. The local trailer information includes when it was added to the database, the local trailer name matched to the You Tube name,  trailer file size, trailer file size, trailer duration and more.  The checker database also contains a history file which tracks trailer changes over time.  Lastly, it can create a report of any movie in the Mezzmo database which doesn't have a trailer.  This can be handy for cleaning up your Mezzmo database.
 
@@ -33,6 +33,9 @@ Here are the fields in the three CSV files: <br>
 | var2                  | Future use                                                                                 |
 | var3                  | Future use                                                                                 |
 | var4                  | Future use                                                                                 |
+| IMDB_ID               | IMDB movie number for trailer                                                              |
+| TheTVDB_ID            | Future use                                                                                 |
+| TheMovieDB_ID         | Future use                                                                                 |
 
 <br>
 
@@ -69,7 +72,9 @@ Here are the fields in the three CSV files: <br>
 | var2                  | Future use                                                                                 |
 | var3                  | Future use                                                                                 |
 | var4                  | Future use                                                                                 |
-
+| IMDB_ID               | IMDB movie number for trailer                                                              |
+| TheTVDB_ID            | Future use                                                                                 |
+| TheMovieDB_ID         | Future use                                                                                 |
 
 <br>
 
