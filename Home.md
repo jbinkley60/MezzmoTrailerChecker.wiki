@@ -13,7 +13,12 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated May 27, 2023
+Updated June 1, 2023
+
+- v0.0.11 update released <br>
+Added "clean files" and "show files" commands to display and delete orphaned trailer files which do not have a Mezzmo trailer entry in the Mezzmo library <br>
+Added IMDB movie numbers to the mTrailers table to prepare for upcoming support for local IMDB trailers <br>
+Added commit to trailer database after each 500 checks during large full library trailer database checks <br>
 
 - v0.0.10 update released <br>
 Added hardware encoding support for nVidia to speed up converting trailers <br>
@@ -32,17 +37,9 @@ Added frame rate statistics display. <br>
 Improved trailer file naming for You Tube trailers with very short names filled with odd characters. <br>
 Fixed command line error if the first argument was invalid.  Now the help screen will appear vs. a Python error. <br>
 
-- v0.0.7 update released <br>
-Improved trailer file name dupe checking when a movie has many trailers with the same name after trimming extraneous You Tube characters. <br>
-Added average trailer file size calculation to the stats output <br>
-Added "CSV notrail" command to generate a listing of all movies in the Mezzmo database which have no trailers. <br>
-Increased movies per fetch maximum to 50 per run and You Tube trailer fetches per day to 400. <br>
-Code cleanup and additional Python level error checking <br>
-
 
 **Potential Upcoming Features**  <br>
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
-* Identify / remove local trailers from trailer folder which are not in Mezzmo
 * Add support for IMDB local trailers 
 
 
