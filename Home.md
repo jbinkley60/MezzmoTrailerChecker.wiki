@@ -13,8 +13,11 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated June 1, 2023
+Updated June 22, 2023
 
+- v0.0.12 update released <br>
+Fixed a bug where file names which contained a + character could not be re-encoded by ffmpeg and the trailer file would not be copied to the local trailer folder <br>
+Added support for fetching IMDB trailers.  When enabled and an IMDB trailer is found, they will be placed first in the list in Mezzmo. 
 - v0.0.11 update released <br>
 Added "clean files" and "show files" commands to display and delete orphaned trailer files which do not have a Mezzmo trailer entry in the Mezzmo library <br>
 Added IMDB movie numbers to the mTrailers table to prepare for upcoming support for local IMDB trailers <br>
@@ -33,14 +36,9 @@ Added the ability to automatically adjust / standardize local trailer frame rate
 Added on demand feature to adjust frame rate and audio levels by trailer frame rate, movie number or a range of movies by number. <br>
 Added frame rate statistics display. <br>
 
-- v0.0.8 update released <br>
-Improved trailer file naming for You Tube trailers with very short names filled with odd characters. <br>
-Fixed command line error if the first argument was invalid.  Now the help screen will appear vs. a Python error. <br>
-
 
 **Potential Upcoming Features**  <br>
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
-* Add support for IMDB local trailers 
 
 
 ***
@@ -51,7 +49,7 @@ Fixed command line error if the first argument was invalid.  Now the help screen
 * Read current You Tube movie trailer information from the Mezzmo database
 * Movie trailers can be fetched by newest, oldest, movie name or movie number
 * Track movies which have local trailers, which don't and last checked time
-* Download high quality trailers from You Tube for local playback with daily limit setting
+* Download high quality trailers from You Tube and IMDB for local playback with daily limit setting
 * Automatically normalize and trim the You Tube trailers names
 * Detect You Tube trailers which cannot be downloaded and marks them "Bad"
 * Automatically remove bad trailers from Mezzmo 
