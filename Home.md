@@ -15,6 +15,10 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 Updated June 22, 2023
 
+- v0.0.13 update released <br>
+Finally stomped out the bug with invalid characters in the trailer names for both You Tube and IMDB trailers which would not allow local trailers to be copied to the local trailer folder. <br>
+Improved available formats matching for both You Tube and IMDB trailers <br>
+
 - v0.0.12 update released <br>
 Fixed a bug where file names which contained a + character could not be re-encoded by ffmpeg and the trailer file would not be copied to the local trailer folder <br>
 Added support for fetching IMDB trailers.  When enabled and an IMDB trailer is found, they will be placed first in the list in Mezzmo. 
