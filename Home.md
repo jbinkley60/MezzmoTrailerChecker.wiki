@@ -13,7 +13,15 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated June 22, 2023
+Updated July 5, 2023
+
+- v0.0.15 update released <br>
+Added option to prepend "ytube_" to You Tube trailer names to assist with future trailer sources, including manual local trailers. <br> 
+
+- v0.0.14 update released <br>
+Simplified the IMDB trailer naming, removing random generated characters by the trailer checker.  Now random characters will only be added to IMDB trailers  if the trailer file name is a duplicate of an already existing trailer file. This is consistent with how You Tube trailers are named.  The prior IMDB naming structure will continue to work fine.  This only impacts new IMDB local trailers. <br>
+Added "clean bad" and "clean long" commands to remove trailer records from the Trailer Checker database which are displayed with a 'Show" command.  Trailers that are long or bad do not get updated into Mezzmo but will stay in the Trailer Checker database until cleaned.  This do not cause a problem.  These new commands just help keep the trailer database cleaner. <br>
+Improved duplicate trailer name checking when multiple You Tube trailer URLs point to the same file name for the same new movie fetch. <br> 
 
 - v0.0.13 update released <br>
 Finally stomped out the bug with invalid characters in the trailer names for both You Tube and IMDB trailers which would not allow local trailers to be copied to the local trailer folder. <br>
@@ -21,7 +29,8 @@ Improved available formats matching for both You Tube and IMDB trailers <br>
 
 - v0.0.12 update released <br>
 Fixed a bug where file names which contained a + character could not be re-encoded by ffmpeg and the trailer file would not be copied to the local trailer folder <br>
-Added support for fetching IMDB trailers.  When enabled and an IMDB trailer is found, they will be placed first in the list in Mezzmo. 
+Added support for fetching IMDB trailers.  When enabled and an IMDB trailer is found, they will be placed first in the list in Mezzmo.  <br>
+
 - v0.0.11 update released <br>
 Added "clean files" and "show files" commands to display and delete orphaned trailer files which do not have a Mezzmo trailer entry in the Mezzmo library <br>
 Added IMDB movie numbers to the mTrailers table to prepare for upcoming support for local IMDB trailers <br>
@@ -30,15 +39,6 @@ Added commit to trailer database after each 500 checks during large full library
 - v0.0.10 update released <br>
 Added hardware encoding support for nVidia to speed up converting trailers <br>
 Fixed minor bug introduced with v0.0.9 which would cause long trailers to go through frame rate adjustments and be copied into the trailer folder vs. being discarded. <br>
-
-- v0.0.9 update released <br>
-Added statistics for count of movies with local trailers and those with no movie trailers in Mezzmo. <br>
-Added trailer fps check to add trailer frame rate to trailer checker database. <br>
-Fixed bug where a check new would continually check the same trailers vs. checking the oldest last checked trailers. <br>
-Fixed minor bug where check new would not check a local trailer with "youtube" trailer in the file name. <br>
-Added the ability to automatically adjust / standardize local trailer frame rates and audio levels as new local trailers are fetched with  a backup option to retain the original unmodified local trailer.  <br>
-Added on demand feature to adjust frame rate and audio levels by trailer frame rate, movie number or a range of movies by number. <br>
-Added frame rate statistics display. <br>
 
 
 **Potential Upcoming Features**  <br>
