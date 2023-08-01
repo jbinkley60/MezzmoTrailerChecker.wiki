@@ -1,6 +1,6 @@
-Last updated June 27, 2023
+Last updated August 1, 2023
 
-There Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
+The Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
 
 ### Command options
