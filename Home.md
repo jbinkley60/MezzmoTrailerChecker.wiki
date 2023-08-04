@@ -13,7 +13,10 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated July 5, 2023
+Updated August 4, 2023
+
+- v0.0.16 update released <br>
+Fixed a bug where a You Tube server 403 error would cause the trailer checker to stop fetching any further trailers.  Now trailers which cause a 403 error will be marked as bad and removed from Mezzmo. <br>
 
 - v0.0.15 update released <br>
 Added option to prepend "ytube_" to You Tube trailer names to assist with future trailer sources, including manual local trailers. <br> 
@@ -35,10 +38,6 @@ Added support for fetching IMDB trailers.  When enabled and an IMDB trailer is f
 Added "clean files" and "show files" commands to display and delete orphaned trailer files which do not have a Mezzmo trailer entry in the Mezzmo library <br>
 Added IMDB movie numbers to the mTrailers table to prepare for upcoming support for local IMDB trailers <br>
 Added commit to trailer database after each 500 checks during large full library trailer database checks <br>
-
-- v0.0.10 update released <br>
-Added hardware encoding support for nVidia to speed up converting trailers <br>
-Fixed minor bug introduced with v0.0.9 which would cause long trailers to go through frame rate adjustments and be copied into the trailer folder vs. being discarded. <br>
 
 
 **Potential Upcoming Features**  <br>
