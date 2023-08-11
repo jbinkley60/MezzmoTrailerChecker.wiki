@@ -13,7 +13,12 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated August 4, 2023
+Updated August 11, 2023
+
+- v0.0.17 update released <br>
+Fixed bug introduced in v0.0.15 which was causing You Tube 403 errors due to an improper trailer format response parsing.  This would cause You Tube 720P trailer fetch attempts when a 720P trailer format was not available. <br>
+Added logging to show format for attempted fetch trailer requests for IMDB or You tube. Previously only successful trailer fetch results would be logged. <br>
+Updated yt-dlp.exe from v2023.02.17 to v2023.07.06 <br>
 
 - v0.0.16 update released <br>
 Fixed a bug where a You Tube server 403 error would cause the trailer checker to stop fetching any further trailers.  Now trailers which cause a 403 error will be marked as bad and removed from Mezzmo. <br>
@@ -29,16 +34,6 @@ Improved duplicate trailer name checking when multiple You Tube trailer URLs poi
 - v0.0.13 update released <br>
 Finally stomped out the bug with invalid characters in the trailer names for both You Tube and IMDB trailers which would not allow local trailers to be copied to the local trailer folder. <br>
 Improved available formats matching for both You Tube and IMDB trailers <br>
-
-- v0.0.12 update released <br>
-Fixed a bug where file names which contained a + character could not be re-encoded by ffmpeg and the trailer file would not be copied to the local trailer folder <br>
-Added support for fetching IMDB trailers.  When enabled and an IMDB trailer is found, they will be placed first in the list in Mezzmo.  <br>
-
-- v0.0.11 update released <br>
-Added "clean files" and "show files" commands to display and delete orphaned trailer files which do not have a Mezzmo trailer entry in the Mezzmo library <br>
-Added IMDB movie numbers to the mTrailers table to prepare for upcoming support for local IMDB trailers <br>
-Added commit to trailer database after each 500 checks during large full library trailer database checks <br>
-
 
 **Potential Upcoming Features**  <br>
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
