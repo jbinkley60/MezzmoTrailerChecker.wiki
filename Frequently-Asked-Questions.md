@@ -3,7 +3,7 @@ Mezzmo and Kodi together offer a powerful combination of capabilities to maximiz
 
 
 **This page is still under development with additional questions being added daily.  Please check back often.**  <br>
-Last updated May 7, 2023
+Last updated August 18, 2023
 
 ### Features and Functionality
 
@@ -20,8 +20,11 @@ Last updated May 7, 2023
 **A.**  Technically, yes.  Mezzmo will support local trailers on a local web server.  However, the Mezzmo Trailer Checker is currently written for hosting trailers on a file share with a drive letter.  If there is enough interest in hosting trailers on a local web server, I can look into the coding required and what functionality might be lost with this method.  <br>
 
 **Q.**  I am already running Kodi with a movie trailer tool.  Why do I need the Mezzmo Trailer Checker ? <br>
-**A.**  I believe the Mezzmo Trailer Checker is far superior to other solutions with its level of integration with Mezzmo and Kodi, [the features](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki#features) it provides (including downloading trailers, options for automatic reordering, automatic trailer availability validation, setting trailer limits etc..), automation \ ease of support and performance with using local trailers vs. Internet real time playback.  <br> 
+**A.**  I believe the Mezzmo Trailer Checker is far superior to other solutions with its level of integration with Mezzmo and Kodi, [the features](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki#features) it provides (including downloading trailers, options for automatic reordering, automatic trailer availability validation, setting trailer limits etc..), automation \ ease of support and performance with using local trailers vs. Internet real time playback.  <br>
 
+**Q.**  Why would I use the Mezzmo Trailer Checker vs. the Kodi [IMDB Trailers](https://forum.kodi.tv/showthread.php?tid=352127) addon ? <br>
+**A.**  Ultimately you need to answer that question and per the question above, you should be able to run both at the same time.  The Mezzmo Trailer checker tool is designed to download both You Tube and IMDB high quality trailers (if you get an IMDB API Key) for movies in your Mezzmo library, host them locally and make them available to all Kodi clients for playback via your Mezzmo server.  The IMDB Trailers addon is a Kodi client by client based addon solution which is focused on IMDB only and provides more features for upcoming movies and similar.  I believe the The IMDB Trailers addon retrieves the trailers in real time vs. downloading in advance and it does have a few other addon dependencies in order to function.  The Mezzmo Trailer Checker requires Mezzmo and the Mezzmo Kodi addon to operate properly.  <br>       
+ 
 **Q.**  Can I run the Mezzmo Trailer Checker with my existing Kodi trailer tool ? <br>
 **A.**  Yes, you should be able to with no problems.  The Mezzmo Trailer Checker does not integrate with Kodi directly.  That is handled by the Mezzmo Kodi addon.  [See here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/How-it-works-%3F) for more information on how the pieces fit together. <br>
 
