@@ -1,4 +1,4 @@
-Last updated July 5, 2023
+Last updated September 28, 2023
 
 <br>
 
@@ -31,6 +31,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | None                  | Hardware encoding (nevc or none).  NEVC is nVidia encoding                                 |
 | None                  | IMDB API Key for IMDB trailers - None if no key  (see IMDB trailer note below)             |
 | Yes                   | Prepend "ytube_" to You Tube trailers.  This is helpful if you have manual trailers        |
+| mp4                   | Output format.  mp4 or mkv.  mp4 is default.                                               |
 
 
 **Notes**
