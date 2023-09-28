@@ -1,4 +1,4 @@
-Last updated August 1, 2023
+Last updated September 28, 2023
 
 The Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -20,7 +20,8 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | check                 | Updates missing trailer duration, size or resolution information in the Checker database         |
 | check new             | Updates and overwrites trailer duration, size, resolution and frame rate fields in Checker database          |
 | adjust frame          | Adjust trailers by current frame rate (i.e. adjust frame 25)                                     |
-| adjust number         | Adjust trailers by movie number or range (i.e. adjust movie 1 or adjust movie 1 10)              | 
+| adjust number         | Adjust trailers by movie number or range (i.e. adjust movie 1 or adjust movie 1 10)              |
+| adjust format         | Adjust trailer output format (i.e. adjust format 20 .  Converts format for 20 trailers) 200 is max | 
 | stats                 | Generates summary statistics for trailers                                                        | 
 | stats frame           | Generates frame rate summary statistics for local trailers                                       | 
 | show                  | Generates [a listing](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg) of all Mezzmo trailers with an error status                                  |                                                                                                
