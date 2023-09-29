@@ -7,33 +7,34 @@ The Mezzmo Trailer Checker is totally command line driven.  Below are the curren
 
 The Mezzmo Trailer checker has a small set of commands to operate the tool, download trailers, update your database and provide CSV output reports.
 
-|       Command         |                   Function                                                                       |
-|-----------------------|--------------------------------------------------------------------------------------------------|
-| sync                  | Syncs the Mezzmo Trailer Checker to the Mezzmo database without fetching any trailers.           |
-| trailer               | Runs the trailer checker normally starting with the first / oldest movie in the Mezzmo database. |
-| trailer new           | Runs the trailer checker normally starting with the newest movie in the Mezzmo database.         |
-| trailer name          | Runs trailer checker for movie name (i.e. trailer name "Christmas Vacation" )                    | 
-| trailer number        | Runs trailer checker for movie number (i.e. trailer number 1215)                                 | 
-| csv trailer           | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the trailer information in the Mezzmo Trailer Checker                    |
-| csv history           | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the history information in the Mezzmo Trailer Checker
-| csv notrail           | Creates a CSV file with a listing of all movies in the Mezzmo database with no trailers          |
-| check                 | Updates missing trailer duration, size or resolution information in the Checker database         |
-| check new             | Updates and overwrites trailer duration, size, resolution and frame rate fields in Checker database          |
-| adjust frame          | Adjust trailers by current frame rate (i.e. adjust frame 25)                                     |
-| adjust number         | Adjust trailers by movie number or range (i.e. adjust movie 1 or adjust movie 1 10)              |
-| adjust format         | Adjust trailer output format (i.e. adjust format 20 .  Converts format for 20 trailers) 200 is max | 
-| stats                 | Generates summary statistics for trailers                                                        | 
-| stats frame           | Generates frame rate summary statistics for local trailers                                       | 
-| show                  | Generates [a listing](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg) of all Mezzmo trailers with an error status                                  |                                                                                                
-| show name             | Displays trailer information for movie name (i.e. show name "Christmas Vacation" )               | 
-| show number           | Displays trailer information for movie number (i.e. show number 1215)                            | 
-| show files            | Displays orphaned local trailer files which do not have a Mezzmo database trailer entry          | 
-| clean name            | Clears trailer database information for movie name (i.e. clean name "Christmas Vacation" )       | 
-| clean number          | Clears trailer database information for movie number (i.e. clean number 1215)                    |
-| clean bad             | Clears trailer database information for trailers with Bad status                                 | 
-| clean long            | Clears trailer database information for trailers with Long status                                | 
-| clean  files          | Deletes orphaned local trailer files which do not have a Mezzmo database trailer entry           | 
-| backup                | Creates a time stamped file name backup of the Mezzmo Trailer Checker database                   | 
+|       Command           |                   Function                                                                       |
+|-------------------------|--------------------------------------------------------------------------------------------------|
+| sync                    | Syncs the Mezzmo Trailer Checker to the Mezzmo database without fetching any trailers.           |
+| trailer                 | Runs the trailer checker normally starting with the first / oldest movie in the Mezzmo database. |
+| trailer new             | Runs the trailer checker normally starting with the newest movie in the Mezzmo database.         |
+| trailer name            | Runs trailer checker for movie name (i.e. trailer name "Christmas Vacation" )                    | 
+| trailer number          | Runs trailer checker for movie number (i.e. trailer number 1215)                                 | 
+| csv trailer             | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the trailer information in the Mezzmo Trailer Checker                    |
+| csv history             | Creates a [CSV file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) with the history information in the Mezzmo Trailer Checker
+| csv notrail             | Creates a CSV file with a listing of all movies in the Mezzmo database with no trailers          |
+| check                   | Updates missing trailer duration, size or resolution information in the Checker database         |
+| check new               | Updates and overwrites trailer duration, size, resolution and frame rate fields in Checker database          |
+| adjust frame            | Adjust trailers by current frame rate (i.e. adjust frame 25)                                     |
+| adjust number           | Adjust trailers by movie number or range (i.e. adjust movie 1 or adjust movie 1 10)              |
+| adjust format           | Adjust trailer output format (i.e. adjust format 20 .  Converts format for 20 trailers) 200 is max |
+| adjust format x number  | Adjust trailer format output for movie number x                                                |
+| stats                   | Generates summary statistics for trailers                                                        | 
+| stats frame             | Generates frame rate summary statistics for local trailers                                       | 
+| show                    | Generates [a listing](https://user-images.githubusercontent.com/63779136/233056976-9612286d-c8b1-47b4-a84e-f1421c76d6cd.jpg) of all Mezzmo trailers with an error status                                  |                                                                                                
+| show name               | Displays trailer information for movie name (i.e. show name "Christmas Vacation" )               | 
+| show number             | Displays trailer information for movie number (i.e. show number 1215)                            | 
+| show files              | Displays orphaned local trailer files which do not have a Mezzmo database trailer entry          | 
+| clean name              | Clears trailer database information for movie name (i.e. clean name "Christmas Vacation" )       | 
+| clean number            | Clears trailer database information for movie number (i.e. clean number 1215)                    |
+| clean bad               | Clears trailer database information for trailers with Bad status                                 | 
+| clean long              | Clears trailer database information for trailers with Long status                                | 
+| clean  files            | Deletes orphaned local trailer files which do not have a Mezzmo database trailer entry           | 
+| backup                  | Creates a time stamped file name backup of the Mezzmo Trailer Checker database                   | 
 
 <br>
 
