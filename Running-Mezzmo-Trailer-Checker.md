@@ -1,4 +1,4 @@
-Last updated September 28, 2023
+Last updated September 29, 2023
 
 The Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -206,6 +206,33 @@ Example on demand adjustments:
 
 
 **Note -** if you request more than 50 the Mezzmo Trailer Checker will adjust the first 50 which match your requested criteria.  If you want to do more than the 50 just run the command again and the Mezzmo Trailer checker will do the next 50. 
+
+
+### Adjusting Formats
+
+Like adjusting trailer frame rates and audio levels, beginning with v0.0.18 you can now download trailers in either mp4 or mkv format or if you've downloaded in either format you can convert your trailers to the other format.  Before doing any format adjustments you will need to ensure the [configuration file](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) has the desired format setting.  This setting controls new downloads and trailer format adjustments.  The only valid options are mp4 and mkv with mp4 being the default.However, some devices such as Roku units are unable to play high resolution mp4 files but can play the mkv format.
+
+**Before doing trailer format adjustments you should do a backup of your Mezzmo database and stop the Mezzmo server service and GUI.**
+
+
+|       Command           |                   Function                                                                         |
+|-------------------------|----------------------------------------------------------------------------------------------------|
+| adjust format x         | Adjust trailer output format (i.e. adjust format 20 .  Converts format for 20 trailers) 200 is max |
+| adjust format x number  | Adjust trailer format output for movie number x                                                    |
+
+**Note** - when running the **adjust format x** command the most recently added  x number of trailers will be converted.  This is intended for bulk conversions, in a situation where you are wanting to convert all of your trailers to another format.   
+
+<br>
+
+When running either command you will see the screen output for what is happening and everything will be logged to the logfile specified in the configuration settings.
+
+
+
+![usage10](https://github.com/jbinkley60/MezzmoTrailerChecker/assets/63779136/cb67794b-f2e1-4085-bf62-02a371ee1ec2)
+
+
+
+
 
 <br>
 <br>
