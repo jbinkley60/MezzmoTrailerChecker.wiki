@@ -13,7 +13,11 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated August 11, 2023
+Updated September 29, 2023
+
+- v0.0.18 update released <br>
+Fixed a bug which would occur when an IMDB movie trailer had a comma in the name when fetched and the trailer needed the frame rate or audio adjusted. <br>
+Added option to output trailers in mkv format instead of mp4.  This allows Roku devices and similar which don't support higher resolution mp4 video playback to be able to play local trailers.  There is also a new "adjust format" command to do bulk conversions from mp4 to mkv up to 200 trailers for each run.  <br>
 
 - v0.0.17 update released <br>
 Fixed bug introduced in v0.0.15 which was causing You Tube 403 errors due to an improper trailer format response parsing.  This would cause You Tube 720P trailer fetch attempts when a 720P trailer format was not available. <br>
@@ -26,14 +30,6 @@ Fixed a bug where a You Tube server 403 error would cause the trailer checker to
 - v0.0.15 update released <br>
 Added option to prepend "ytube_" to You Tube trailer names to assist with future trailer sources, including manual local trailers. <br> 
 
-- v0.0.14 update released <br>
-Simplified the IMDB trailer naming, removing random generated characters by the trailer checker.  Now random characters will only be added to IMDB trailers  if the trailer file name is a duplicate of an already existing trailer file. This is consistent with how You Tube trailers are named.  The prior IMDB naming structure will continue to work fine.  This only impacts new IMDB local trailers. <br>
-Added "clean bad" and "clean long" commands to remove trailer records from the Trailer Checker database which are displayed with a 'Show" command.  Trailers that are long or bad do not get updated into Mezzmo but will stay in the Trailer Checker database until cleaned.  This do not cause a problem.  These new commands just help keep the trailer database cleaner. <br>
-Improved duplicate trailer name checking when multiple You Tube trailer URLs point to the same file name for the same new movie fetch. <br> 
-
-- v0.0.13 update released <br>
-Finally stomped out the bug with invalid characters in the trailer names for both You Tube and IMDB trailers which would not allow local trailers to be copied to the local trailer folder. <br>
-Improved available formats matching for both You Tube and IMDB trailers <br>
 
 **Potential Upcoming Features**  <br>
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
@@ -63,13 +59,14 @@ Improved available formats matching for both You Tube and IMDB trailers <br>
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
 * Option to [automatically adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) / standardize trailer frame rates
 * Option to [adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) trailer audio level  
-* Hardware encoding acceleration to improve speed  - **New**
+* Option to set output trailer output format to mp4 or mkv and perform [bulk adjustments](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-formats) to current local trailers - **New**
+* Hardware encoding acceleration to improve speed
 * Check feature to update trailer size, resolution and duration after manual trailer changes
 * Added checks for missing trailer files and trailer files with invalid names
-* Show and delete orphaned local trailer files with do not have a Mezzmo database trailer entry - **Mew**
+* Show and delete orphaned local trailer files with do not have a Mezzmo database trailer entry
 * Full detailed logfile
 * Full Trailer checker statistics
-* [CSV Export](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) of trailer information, checker history and movies in the Mezzmo Db without trailers.
+* [CSV Export](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) of trailer information, checker history and movies in the Mezzmo DB without trailers.
 * Command line backups of Mezzmo Trailer Checker database
 * User ability to clear trailer information by movie name or database number 
 
