@@ -13,7 +13,10 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated September 29, 2023
+Updated October 9, 2023
+
+- v0.0.19 update released <br>
+Fixed a bug where a You Tube trailer URL which started with http:// vs. https:// would cause an index out of range error. <br>
 
 - v0.0.18 update released <br>
 Fixed a bug which would occur when an IMDB movie trailer had a comma in the name when fetched and the trailer needed the frame rate or audio adjusted. <br>
@@ -26,9 +29,6 @@ Updated yt-dlp.exe from v2023.02.17 to v2023.07.06 <br>
 
 - v0.0.16 update released <br>
 Fixed a bug where a You Tube server 403 error would cause the trailer checker to stop fetching any further trailers.  Now trailers which cause a 403 error will be marked as bad and removed from Mezzmo. <br>
-
-- v0.0.15 update released <br>
-Added option to prepend "ytube_" to You Tube trailer names to assist with future trailer sources, including manual local trailers. <br> 
 
 
 **Potential Upcoming Features**  <br>
