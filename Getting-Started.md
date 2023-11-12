@@ -1,4 +1,4 @@
-Last updated April 10, 2023
+Last updated November 12, 2023
 
 There is a lot of information in this Wiki and it may feel a bit daunting to get started.  The goal of [this tool](https://github.com/jbinkley60/MezzmoTrailerChecker), the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin) and [Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp) itself is to make things as easy as possible to give you your time back to enjoy viewing your media vs. spending all your time managing the tools and infrastructure.  
 
@@ -13,7 +13,7 @@ There is a lot of information in this Wiki and it may feel a bit daunting to get
 Getting started with the Mezzmo Trailer Checker a fairly simple 5 step process:
 
 1. Ensure Python 3.x is loaded on the Windows computer which will be running this tool.  Python3.x can be [found here](https://www.python.org/downloads/).
-2. Download the latest version of the Mezzmo Trailer checker from the [Releases](https://github.com/jbinkley60/MezzmoTrailerChecker/releases) section of the GitHub page.  Look for the Latest Version tag (in this case 0.0.17) and click on the first Zip file in the Assets section.  In this case it is mezzmo_trailer_checker_v.0.0.17.zip .  The tool is distributed this way because it contains 2 binaries which are required for operation.  The binary files are [ffmpeg](https://ffmpeg.org/) and [yt-dlp](https://github.com/yt-dlp/yt-dlp) both for Windows.
+2. Download the latest version of the Mezzmo Trailer checker from the [Releases](https://github.com/jbinkley60/MezzmoTrailerChecker/releases) section of the GitHub page.  Look for the Latest Version tag (in this case 0.0.19) and click on the first Zip file in the Assets section.  In this case it is mezzmo_trailer_checker_v.0.0.19.zip .  The tool is distributed this way because it contains 2 binaries which are required for operation.  The binary files are [ffmpeg](https://ffmpeg.org/) and [yt-dlp](https://github.com/yt-dlp/yt-dlp) both for Windows.
 3. Unzip the downloaded release zip file into the folder in which you want to run on your system.  It is highly suggested to unzip this file into an empty folder which will only contain the Mezzmo Trailer checker.
 4. Update the config.txt file to fit your environment.  The instructions can be [found here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File).
 5. Run the Mezzmo Trailer Checker tool.  Instructions can be [found here](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker). 
