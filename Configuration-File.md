@@ -1,4 +1,4 @@
-Last updated September 28, 2023
+Last updated February 21, 2023
 
 <br>
 
@@ -29,7 +29,8 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | Yes                   | Keep original trailer backup copy when adjusting frame rate or audio level                 |
 | 100                   | Trailer volume level adjustment.  30%-200% - Default is 100 for no changes                 |
 | None                  | Hardware encoding (nevc or none).  NEVC is nVidia encoding                                 |
-| None                  | IMDB API Key for IMDB trailers - None if no key  (see IMDB trailer note below)             |
+| None                  | IMDB API Key for IMDB trailers - None if no key or Manual for user entered URLs            |
+|                       | (see IMDB trailer note below)                                                              |
 | Yes                   | Prepend "ytube_" to You Tube trailers.  This is helpful if you have manual trailers        |
 | mp4                   | Output format.  mp4 or mkv.  mp4 is default.                                               |
 
@@ -48,8 +49,13 @@ While there are a number of options, the first 3 are the most important and defi
 
 **IMDB Local Trailers**
 
-An IMDB key is required to fetch IMDb local trailers.  This is required to match the IMDB movie number to the download URL via their API.  Keys are available [here](https://imdb-api.com/pricing) .  A free key will allow downloading up to 100 IMDB trailers per day.  Higher capacity keys are available at a nominal cost.  An IMDB key can be shared between the Mezzmo Artwork Checker and the Mezzmo Trailer Checker.
+An IMDB key is required to fetch IMDb local trailers automatically.  This is required to match the IMDB movie number to the download URL via their API.  Keys are available [here](https://imdb-api.com/pricing) .  A free key will allow downloading up to 100 IMDB trailers per day.  Higher capacity keys are available at a nominal cost.  An IMDB key can be shared between the Mezzmo Artwork Checker and the Mezzmo Trailer Checker.
 
+Beginning with version 0.0.20 you can change the config file option to manual and you will be prompted to enter your own IMDB trailer URL which you can get from the IMDB website by right clicking on the trailer video. Typically the trailer URLS are in the form of:  
+
+https://www.imdb.com/video/vi2101135129/?ref_=tt_vi_i_1 
+
+The Mezzmo Trailer Checker will then fetch the trailer from IMDB and add it to the Mezzmo Kodi addon trailer and Mezzmo libraries.  You can also hit Enter when prompted for an IMDB trailer URL when you don't have a URL for a specific movie being fetched.
 
 <br>
 <br>
