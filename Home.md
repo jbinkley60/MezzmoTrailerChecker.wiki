@@ -13,7 +13,11 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated March 25, 2024
+Updated April 20, 2024
+
+- v0.0.23 update released <br>
+Fixed bug where Clean Files command was only checking .mp4 trailer files and not .mkv trailer files. <br>
+Updated yt-dlp.exe to eliminate Android warning messages <br>
 
 - v0.0.22 update released <br>
 Fixed getting IMDB trailer information when using an IMDB-API key.  IMDB-API changed their URL to TV-API.  This release fixes the issue and previous IMDB-API keys should continue to work normally.
@@ -30,10 +34,6 @@ Minor bugfix where trailer format conversion from mp4 to mkv would stall if dest
 
 - v0.0.19 update released <br>
 Fixed a bug where a You Tube trailer URL which started with http:// vs. https:// would cause an index out of range error. <br>
-
-- v0.0.18 update released <br>
-Fixed a bug which would occur when an IMDB movie trailer had a comma in the name when fetched and the trailer needed the frame rate or audio adjusted. <br>
-Added option to output trailers in mkv format instead of mp4.  This allows Roku devices and similar which don't support higher resolution mp4 video playback to be able to play local trailers.  There is also a new "adjust format" command to do bulk conversions from mp4 to mkv up to 200 trailers for each run.  <br>
 
 
 **Potential Upcoming Features**  <br>
