@@ -13,7 +13,13 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated April 20, 2024
+Updated August 17, 2024
+
+- v0.0.24 update released <br>
+Fixed typo on statistics output <br>
+Updated yt-dlp.exe to eliminate warning messages  <br>
+Added automatic yt-dlp.exe update checking/updating to the latest version  <br>
+Added option to only fetch TMDB YouTube trailers and ignore featurettes,  video clips, shorts etc..  <br>
 
 - v0.0.23 update released <br>
 Fixed bug where Clean Files command was only checking .mp4 trailer files and not .mkv trailer files. <br>
@@ -26,15 +32,6 @@ Fixed getting IMDB trailer information when using an IMDB-API key.  IMDB-API cha
 Updated yt-dlp.exe to eliminate 404 error messages <br>
 Fixed minor bug detecting 1080P / 49k audio  format (140/139) <br>
 Added logging of fetch and trailer formats results commands to logfile for easier troubleshooting <br>
-
-- v0.0.20 update released <br>
-Added the ability to manually enter your own IMDB trailer URLs vs. needing an IMDB key.  See config file. <br> 
-Updated version of yt-dlp.exe to address IMDB download issues with certain newer trailers <br>
-Minor bugfix where trailer format conversion from mp4 to mkv would stall if destination file name already existed. <tr>
-
-- v0.0.19 update released <br>
-Fixed a bug where a You Tube trailer URL which started with http:// vs. https:// would cause an index out of range error. <br>
-
 
 **Potential Upcoming Features**  <br>
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
@@ -60,7 +57,8 @@ Fixed a bug where a You Tube trailer URL which started with http:// vs. https://
 * Option to limit how many trailers per movie
 * Option to order trailers by size
 * Option to prefer official trailers
-* Option for local trailers only
+* Option for local only trailers
+* Option to only download TMDB YouTube trailers and ignore clips, featurettes, shorts etc... 
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
 * Option to [automatically adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) / standardize trailer frame rates
 * Option to [adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) trailer audio level  
