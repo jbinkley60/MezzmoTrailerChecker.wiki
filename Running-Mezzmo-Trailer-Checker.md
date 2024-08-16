@@ -1,4 +1,4 @@
-Last updated September 29, 2023
+Last updated August 17, 2023
 
 The Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -32,7 +32,8 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | clean name              | Clears trailer database information for movie name (i.e. clean name "Christmas Vacation" )       | 
 | clean number            | Clears trailer database information for movie number (i.e. clean number 1215)                    |
 | clean bad               | Clears trailer database information for trailers with Bad status                                 | 
-| clean long              | Clears trailer database information for trailers with Long status                                | 
+| clean long              | Clears trailer database information for trailers with Long status                                |
+| clean skip              | Clears trailer database information for trailers with Skip status                                | 
 | clean  files            | Deletes orphaned local trailer files which do not have a Mezzmo database trailer entry           | 
 | backup                  | Creates a time stamped file name backup of the Mezzmo Trailer Checker database                   | 
 
