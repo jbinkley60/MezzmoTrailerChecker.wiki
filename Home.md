@@ -42,12 +42,12 @@ Added logging of fetch and trailer formats results commands to logfile for easie
 
 ### Features
 
-* Read current You Tube movie trailer information from the Mezzmo database
+* Read current YouTube movie trailer information from the Mezzmo database
 * Movie trailers can be fetched by newest, oldest, movie name or movie number
 * Track movies which have local trailers, which don't and last checked time
-* Download high quality trailers from You Tube and IMDB for local playback with daily limit setting
-* Automatically normalize and trim the You Tube trailers names
-* Detect You Tube trailers which cannot be downloaded and marks them "Bad"
+* Download high quality trailers from YouTube and IMDB for local playback with daily limit setting
+* Automatically normalize and trim the YouTube trailers names
+* Detect YouTube trailers which cannot be downloaded and marks them "Bad"
 * Automatically remove bad trailers from Mezzmo 
 * User selectable feature of 480P, 720P or 1080P quality trailers (if available, otherwise best quality available)
 * Option to set the maximum duration of trailers
@@ -59,7 +59,7 @@ Added logging of fetch and trailer formats results commands to logfile for easie
 * Option to prefer official trailers
 * Option for local only trailers
 * Option to only download TMDB YouTube trailers and ignore clips, featurettes, shorts etc...   - **New**
-* Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
+* Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow YouTube trailers for Mezzmo web interface
 * Option to [automatically adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) / standardize trailer frame rates
 * Option to [adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) trailer audio level  
 * Option to set output trailer output format to mp4 or mkv and perform [bulk adjustments](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-formats) to current local trailers
