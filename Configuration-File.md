@@ -52,7 +52,7 @@ While there are a number of options, the first 3 are the most important and defi
 
 An IMDB key is required to fetch IMDb local trailers automatically.  This is required to match the IMDB movie number to the download URL via their API.  Keys are available [here](https://imdb-api.com/pricing) .  A free key will allow downloading up to 100 IMDB trailers per day.  Higher capacity keys are available at a nominal cost.  An IMDB key can be shared between the Mezzmo Artwork Checker and the Mezzmo Trailer Checker.
 
-Beginning with version 0.0.20 you can change the config file option to manual and you will be prompted to enter your own IMDB trailer URL which you can get from the IMDB website by right clicking on the trailer video. Typically the trailer URLS are in the form of:  
+Beginning with version 0.0.20 you can change the config file option to manual and you will be prompted to enter your own IMDB trailer URL which you can get from the IMDB website by right clicking on the trailer video. Typically the trailer URLs are in the form of:  
 
 https://www.imdb.com/video/vi2101135129/?ref_=tt_vi_i_1 
 
