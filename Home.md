@@ -58,11 +58,11 @@ Added logging of fetch and trailer formats results commands to logfile for easie
 * Option to order trailers by size
 * Option to prefer official trailers
 * Option for local only trailers
-* Option to only download TMDB YouTube trailers and ignore clips, featurettes, shorts etc... 
+* Option to only download TMDB YouTube trailers and ignore clips, featurettes, shorts etc...   - **New**
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow You Tube trailers for Mezzmo web interface
 * Option to [automatically adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) / standardize trailer frame rates
 * Option to [adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) trailer audio level  
-* Option to set output trailer output format to mp4 or mkv and perform [bulk adjustments](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-formats) to current local trailers - **New**
+* Option to set output trailer output format to mp4 or mkv and perform [bulk adjustments](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-formats) to current local trailers
 * Hardware encoding acceleration to improve speed
 * Check feature to update trailer size, resolution and duration after manual trailer changes
 * Added checks for missing trailer files and trailer files with invalid names
