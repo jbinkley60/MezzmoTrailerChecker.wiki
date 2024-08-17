@@ -67,7 +67,7 @@ Added logging of fetch and trailer formats results commands to logfile for easie
 * Check feature to update trailer size, resolution and duration after manual trailer changes
 * Added checks for missing trailer files and trailer files with invalid names
 * Show and delete orphaned local trailer files with do not have a Mezzmo database trailer entry
-* Full detailed logfile
+* Full [detailed logfile](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#output-and-logs)
 * Full Trailer checker statistics
 * [CSV Export](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Mezzmo-Trailer-Checker-Data-Export) of trailer information, checker history and movies in the Mezzmo DB without trailers.
 * Command line backups of Mezzmo Trailer Checker database
