@@ -13,7 +13,11 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated August 17, 2024
+Updated October 12, 2024
+
+- v0.0.25 update released <br>
+Code updates to support .exe release option <br>
+Now available in both native Python and Windows x64 exe formats <br>
 
 - v0.0.24 update released <br>
 Fixed typo on statistics output <br>
@@ -28,10 +32,6 @@ Updated yt-dlp.exe to eliminate Android warning messages <br>
 - v0.0.22 update released <br>
 Fixed getting IMDB trailer information when using an IMDB-API key.  IMDB-API changed their URL to TV-API.  This release fixes the issue and previous IMDB-API keys should continue to work normally.
 
-- v0.0.21 update released <br>
-Updated yt-dlp.exe to eliminate 404 error messages <br>
-Fixed minor bug detecting 1080P / 49k audio  format (140/139) <br>
-Added logging of fetch and trailer formats results commands to logfile for easier troubleshooting <br>
 
 **Potential Upcoming Features**  <br>
 * Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
@@ -42,6 +42,7 @@ Added logging of fetch and trailer formats results commands to logfile for easie
 
 ### Features
 
+* Now available in both native Python and Windows x64 EXE formats  - **New**
 * Read current YouTube movie trailer information from the Mezzmo database
 * Movie trailers can be fetched by newest, oldest, movie name or movie number
 * Track movies which have local trailers, which don't and last checked time
