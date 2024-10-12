@@ -1,7 +1,8 @@
-Last updated August 17, 2023
+Last updated October 12, 2023
 
-The Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
+The Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.  
 
+**Note that the native Python and Windows x64 exe formats of the Mezzmo Trailer Checker have the exact same command structures.  You can use trailer_checker.py and trailer_checker.exe interchangeably depending upon which version you are running.** <br>
 
 ### Command options
 
