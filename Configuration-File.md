@@ -1,4 +1,4 @@
-Last updated August 17, 2024
+Last updated January 23, 2025
 
 <br>
 
@@ -34,6 +34,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | Yes                   | Prepend "ytube_" to You Tube trailers.  This is helpful if you have manual trailers        |
 | mp4                   | Output format.  mp4 or mkv.  mp4 is default.                                               |
 | No                    | Only add TMDB YouTube trailers to Mezzmo.  No is  default.                                 |
+| No                    | Clean skipped non-Trailer TMDB files from Trailer DB.  No is  default.                     |     
 
 
 **Notes**
