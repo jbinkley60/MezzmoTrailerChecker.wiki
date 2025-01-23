@@ -14,7 +14,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 |                       | folder where trailers will be stored                                                       |
 | e:\trailers\          | This is the trailer storage location from your Mezzmo server so it can find them           |
 | 10                    | Number of movies to fetch trailers (1-20 recommended, 50 Max)                              |
-| 10			| Number of local trailers per movie (1-20) **Suggest 20 if Only add TMDB YouTube trailers is Yes** |                                                  
+| 10			| Number of local trailers per movie (1-50) **Suggest 50 if Only add TMDB YouTube trailers is Yes otherwise use a smaller value** |                                                  
 | 1080			| Maximum resolution (1080, 720 or 480) of local trailers to be fetched                      |
 | 240                   | Maximum duration of trailer to download in seconds (180-300 recommended)                   |
 | Yes			| Lock metadata in Mezzmo after completion (prevents Mezzmo from overwriting trailer info)   |
