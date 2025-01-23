@@ -1,4 +1,4 @@
-Last updated October 12, 2023
+Last updated January 23, 2025
 
 The Mezzmo Trailer Checker is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.  
 
@@ -36,7 +36,8 @@ The Mezzmo Trailer checker has a small set of commands to operate the tool, down
 | clean long              | Clears trailer database information for trailers with Long status                                |
 | clean skip              | Clears trailer database information for trailers with Skip status                                | 
 | clean  files            | Deletes orphaned local trailer files which do not have a Mezzmo database trailer entry           | 
-| backup                  | Creates a time stamped file name backup of the Mezzmo Trailer Checker database                   | 
+| backup                  | Creates a time stamped file name backup of the Mezzmo Trailer Checker database                   |
+| update                  | Force update check for yt-dlp.exe.  Otherwise check is once a day.                               | 
 
 <br>
 
