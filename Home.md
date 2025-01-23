@@ -16,7 +16,7 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 Updated January 23, 2025
 
 - v0.0.26 released <br>
-Increased the maximum number of trailer to fetch per movie from 20 to 50. It is recommended to set to 50 if you have enabled only fetch TMDB YouTube trailers and ignore featurettes, video clips, shorts etc. If this is disabled then set the number much lower. <br>
+Increased the maximum number of trailers to fetch per movie from 20 to 50. It is recommended to set to 50 if you have enabled only fetch TMDB YouTube trailers and ignore featurettes, video clips, shorts etc. If this is disabled then set the number much lower. <br>
 Added a configuration file option to automatically clean skipped non-trailer files from the trailer DB if the same only fetch TMDB YouTube trailers option is enabled.  This avoids manually database cleaning of skipped files. <br>
 Added automatic logfile pruning to 10,000 lines <br>
 Fixed bug where command line Help would not work only ? worked <br>
