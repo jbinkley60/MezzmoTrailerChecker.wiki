@@ -13,7 +13,16 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated October 12, 2024
+Updated January 23, 2025
+
+- v0.0.26 released <br>
+Increased the maximum number of trailer to fetch per movie from 20 to 50. It is recommended to set to 50 if you have enabled only fetch TMDB YouTube trailers and ignore featurettes, video clips, shorts etc. If this is disabled then set the number much lower. <br>
+Added a configuration file option to automatically clean skipped non-trailer files from the trailer DB if the same only fetch TMDB YouTube trailers option is enabled.  This avoids manually database cleaning of skipped files. <br>
+Added automatic logfile pruning to 10,000 lines <br>
+Fixed bug where command line Help would not work only ? worked <br>
+Modified checking for yt-dlp.exe updates to once a day vs. each time the Trailer Checker is run. <br>
+Added update command to force an immediate yt-dlp.exe update check <br>
+
 
 - v0.0.25 update released <br>
 Code updates to support .exe release option <br>
@@ -28,9 +37,6 @@ Added option to only fetch TMDB YouTube trailers and ignore featurettes,  video 
 - v0.0.23 update released <br>
 Fixed bug where Clean Files command was only checking .mp4 trailer files and not .mkv trailer files. <br>
 Updated yt-dlp.exe to eliminate Android warning messages <br>
-
-- v0.0.22 update released <br>
-Fixed getting IMDB trailer information when using an IMDB-API key.  IMDB-API changed their URL to TV-API.  This release fixes the issue and previous IMDB-API keys should continue to work normally.
 
 
 **Potential Upcoming Features**  <br>
