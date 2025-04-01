@@ -13,16 +13,23 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated January 23, 2025
+Updated April 1, 2025
 
-- v0.0.26 released <br>
+- v0.0.28 update released <br>
+Added a fix to address an issue where TV-API (i.e. IMDB) was returning a trailer file URL where a portion of the URL was duplicated.  The trailer checker was still  working because the yt-dlp.exe downloader was ignoring the duplicate portion of the URL but I've gone ahead and added detection to fix the URLs just in case and improve the logging. <br>
+Added improved error logging to make it easier to troubleshoot Python exceptions.
+
+- v0.0.27 update released <br>
+Added checking to ensure HW acceleration was successful during reformatting of trailers.  If not, Trailer Checker will drop back to software only. <br>
+Added displaying and cleaning of trailer file entries with a status of Missing.  These are trailer file entries with no corresponding trailer file. 
+
+- v0.0.26 update released <br>
 Increased the maximum number of trailers to fetch per movie from 20 to 50. It is recommended to set to 50 if you have enabled only fetch TMDB YouTube trailers and ignore featurettes, video clips, shorts etc. If this is disabled then set the number much lower. <br>
 Added a configuration file option to automatically clean skipped non-trailer files from the trailer DB if the same only fetch TMDB YouTube trailers option is enabled.  This avoids manually database cleaning of skipped files. <br>
 Added automatic logfile pruning to 10,000 lines <br>
 Fixed bug where command line Help would not work only ? worked <br>
 Modified checking for yt-dlp.exe updates to once a day vs. each time the Trailer Checker is run. <br>
 Added update command to force an immediate yt-dlp.exe update check <br>
-
 
 - v0.0.25 update released <br>
 Code updates to support .exe release option <br>
@@ -34,13 +41,9 @@ Updated yt-dlp.exe to eliminate warning messages  <br>
 Added automatic yt-dlp.exe update checking/updating to the latest version  <br>
 Added option to only fetch TMDB YouTube trailers and ignore featurettes,  video clips, shorts etc..  <br>
 
-- v0.0.23 update released <br>
-Fixed bug where Clean Files command was only checking .mp4 trailer files and not .mkv trailer files. <br>
-Updated yt-dlp.exe to eliminate Android warning messages <br>
-
 
 **Potential Upcoming Features**  <br>
-* Add the ability to remove trailers from the tracker database when they are no longer in Mezzmo
+* All planned features currently added
 
 
 ***
