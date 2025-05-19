@@ -15,6 +15,9 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 Updated May 19, 2025
 
+- v0.0.29 update released <br>
+Increased the config setting for number of trailers per move to 100.  See [config file wiki page](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) for updated setting recommendations.
+
 - v0.0.28 update released <br>
 Added a fix to address an issue where TV-API (i.e. IMDB) was returning a trailer file URL where a portion of the URL was duplicated.  The trailer checker was still  working because the yt-dlp.exe downloader was ignoring the duplicate portion of the URL but I've gone ahead and added detection to fix the URLs just in case and improve the logging. <br>
 Added improved error logging to make it easier to troubleshoot Python exceptions.
