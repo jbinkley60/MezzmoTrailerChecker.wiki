@@ -13,7 +13,7 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated April 1, 2025
+Updated May 19, 2025
 
 - v0.0.28 update released <br>
 Added a fix to address an issue where TV-API (i.e. IMDB) was returning a trailer file URL where a portion of the URL was duplicated.  The trailer checker was still  working because the yt-dlp.exe downloader was ignoring the duplicate portion of the URL but I've gone ahead and added detection to fix the URLs just in case and improve the logging. <br>
