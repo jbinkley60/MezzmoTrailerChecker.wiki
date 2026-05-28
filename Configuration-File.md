@@ -1,4 +1,4 @@
-Last updated May 19, 2025
+Last updated May 28,2026
 
 <br>
 
@@ -34,7 +34,8 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | Yes                   | Prepend "ytube_" to You Tube trailers.  This is helpful if you have manual trailers        |
 | mp4                   | Output format.  mp4 or mkv.  mp4 is default.                                               |
 | No                    | Only add TMDB YouTube trailers to Mezzmo.  No is  default.                                 |
-| No                    | Clean skipped non-Trailer TMDB files from Trailer DB.  No is  default.                     |     
+| No                    | Clean skipped non-Trailer TMDB files from Trailer DB.  No is  default.                     |
+| None                  | IMDB Browser session type (None, firefox, chrome, edge).  None is default.                 |
 
 
 **Notes**
@@ -58,6 +59,13 @@ Beginning with version 0.0.20 you can change the config file option to manual an
 https://www.imdb.com/video/vi2101135129/?ref_=tt_vi_i_1 
 
 The Mezzmo Trailer Checker will then fetch the trailer from IMDB and add it to the Mezzmo Kodi addon trailer and Mezzmo libraries.  You can also hit Enter when prompted for an IMDB trailer URL when you don't have a URL for a specific movie being fetched.
+
+Beginning with version 0.0.3.0 an additional configuration option was added IMDB Browser session type.  This is because IMDB now requires browser session cookies in order to download a video. If you are going to download trailers from IMDB you will need yo change this setting to your browser type and when you are downloading iMDB trailers you will need to have your browser viewing any webpage on the IMDB website.  https://www.imdb.com will work just fine.  Then when Trailer Checker gets ready to download the trailer it will prompt you to refresh the page you are on so it can get the current session cookies from your browser. Once you refresh your browser and hit enter in the Trailer Checker window you will see the IMDB trailer fetching beginning.
+
+<img width="847" height="480" alt="imdb1" src="https://github.com/user-attachments/assets/928d88a6-42a3-4a9b-9463-16bee668d920" />
+
+Going forward I am hopeful that I can build getting the IMDB session cookies directly from Trailer Checker and not require launching your browser.  That is an aspiration for a future version.
+  
 
 <br>
 <br>
