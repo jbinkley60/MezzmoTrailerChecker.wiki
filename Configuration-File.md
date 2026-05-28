@@ -50,7 +50,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 
 While there are a number of options, the first 3 are the most important and define where the Trailer Checker will find your Mezzmo database and store downloaded trailers.  You might want to change the number of movies to fetch to 1 to start with to ensure things are working properly and then increase it once you are comfortable.  In most cases the default values will be fine for your environment.
 
-**IMDB Local Trailers**
+### **IMDB Local Trailers**
 
 An IMDB key is required to fetch IMDb local trailers automatically.  This is required to match the IMDB movie number to the download URL via their API.  Keys are available [here](https://imdb-api.com/pricing) .  A free key will allow downloading up to 100 IMDB trailers per day.  Higher capacity keys are available at a nominal cost.  An IMDB key can be shared between the Mezzmo Artwork Checker and the Mezzmo Trailer Checker.
 
