@@ -13,7 +13,10 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated May 19, 2025
+Updated May 28, 2026
+
+- v0.0.30 update released <br>
+Fixed an issue with You Tube trailer downloads, added support for [Deno Javascript](https://deno.com/) parsing for You Tube format information and added support for grabbing browser session cookies for [IMDB trailer fetching](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File#imdb-local-trailers).  See [Readme.txt](https://github.com/jbinkley60/MezzmoTrailerChecker/blob/main/README.txt) for all updates.
 
 - v0.0.29 update released <br>
 Increased the config setting for number of trailers per move to 100.  See [config file wiki page](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) for updated setting recommendations.
@@ -54,7 +57,7 @@ Added option to only fetch TMDB YouTube trailers and ignore featurettes,  video 
 
 ### Features
 
-* Now available in both native Python and Windows x64 EXE formats  - **New**
+* Now available in both native Python and Windows x64 EXE formats  
 * Read current YouTube movie trailer information from the Mezzmo database
 * Movie trailers can be fetched by newest, oldest, movie name or movie number
 * Track movies which have local trailers, which don't and last checked time
@@ -71,7 +74,7 @@ Added option to only fetch TMDB YouTube trailers and ignore featurettes,  video 
 * Option to order trailers by size
 * Option to prefer official trailers
 * Option for local only trailers
-* Option to only download TMDB YouTube trailers and ignore clips, featurettes, shorts etc...   - **New**
+* Option to only download TMDB YouTube trailers and ignore clips, featurettes, shorts etc...   
 * Option for supporting [prefer local trailers](https://github.com/Conceiva/MezzmoKodiPlugin/wiki/Movie-Trailers#prefer-local-trailers) capability to allow YouTube trailers for Mezzmo web interface
 * Option to [automatically adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) / standardize trailer frame rates
 * Option to [adjust](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Running-Mezzmo-Trailer-Checker#adjusting-trailers) trailer audio level  
