@@ -16,7 +16,7 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 Updated May 28, 2026
 
 - v0.0.30 update released <br>
-Fixed an issue with You Tube trailer downloads, added support for [Deno Javascript](https://deno.com/) parsing for You Tube format information and added support for grabbing browser session cookies for [IMDB trailer fetching](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File#imdb-local-trailers).  See [Readme.txt](https://github.com/jbinkley60/MezzmoTrailerChecker/blob/main/README.txt) for all updates.
+Fixed an issue with You Tube trailer downloads, added support for [Deno Javascript](https://deno.com/) parsing for You Tube format information and added [configuration option](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) to support Trailer Checker grabbing browser session cookies for [IMDB trailer fetching](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File#imdb-local-trailers).  See [Readme.txt](https://github.com/jbinkley60/MezzmoTrailerChecker/blob/main/README.txt) for all updates.
 
 - v0.0.29 update released <br>
 Increased the config setting for number of trailers per move to 100.  See [config file wiki page](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) for updated setting recommendations.
