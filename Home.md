@@ -13,7 +13,10 @@ The Mezzmo Trailer Checker is a tool designed to help you manage the [local trai
 
 ### What's New ?
 
-Updated May 28, 2026
+Updated November 3, 2026
+
+- v0.0.31 update released <br>
+Significant rewrite of the You Tube formats parser to handle additional trailer formats including different languages.  Without this update some trailers would not be downloaded even though they were available.   
 
 - v0.0.30 update released <br>
 Fixed an issue with You Tube trailer downloads, added support for [Deno Javascript](https://deno.com/) parsing for You Tube format information and added [configuration option](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File) to support Trailer Checker grabbing browser session cookies for [IMDB trailer fetching](https://github.com/jbinkley60/MezzmoTrailerChecker/wiki/Configuration-File#imdb-local-trailers).  See [Readme.txt](https://github.com/jbinkley60/MezzmoTrailerChecker/blob/main/README.txt) for all updates.
@@ -37,15 +40,6 @@ Fixed bug where command line Help would not work only ? worked <br>
 Modified checking for yt-dlp.exe updates to once a day vs. each time the Trailer Checker is run. <br>
 Added update command to force an immediate yt-dlp.exe update check <br>
 
-- v0.0.25 update released <br>
-Code updates to support .exe release option <br>
-Now available in both native Python and Windows x64 exe formats <br>
-
-- v0.0.24 update released <br>
-Fixed typo on statistics output <br>
-Updated yt-dlp.exe to eliminate warning messages  <br>
-Added automatic yt-dlp.exe update checking/updating to the latest version  <br>
-Added option to only fetch TMDB YouTube trailers and ignore featurettes,  video clips, shorts etc..  <br>
 
 
 **Potential Upcoming Features**  <br>
