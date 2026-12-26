@@ -1,4 +1,4 @@
-Last updated May 28,2026
+Last updated December 26,2026
 
 <br>
 
@@ -14,7 +14,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 |                       | folder where trailers will be stored                                                       |
 | e:\trailers\          | This is the trailer storage location from your Mezzmo server so it can find them           |
 | 10                    | Number of movies to fetch trailers (1-20 recommended, 50 Max)                              |
-| 50			| Number of local trailers per movie (1-100) **Suggest 100 if Only add TMDB YouTube trailers is Yes otherwise use a smaller value like 10 or 20** |                                                  
+| 50			| Number of local trailers per movie (1-200) **Suggest 200 if Only add TMDB YouTube trailers is Yes otherwise use a smaller value like 10 or 20** |                                                  
 | 1080			| Maximum resolution (1080, 720 or 480) of local trailers to be fetched                      |
 | 240                   | Maximum duration of trailer to download in seconds (180-300 recommended)                   |
 | Yes			| Lock metadata in Mezzmo after completion (prevents Mezzmo from overwriting trailer info)   |
@@ -28,7 +28,7 @@ The Mezzmo Trailer Checker comes with a [sample configuration file](https://gith
 | 23.976                | Trailer frame rate (0, 23.976, 24, 25, 30, 50) - Default is 23.976 0 - do nothing          |
 | Yes                   | Keep original trailer backup copy when adjusting frame rate or audio level                 |
 | 100                   | Trailer volume level adjustment.  30%-200% - Default is 100 for no changes                 |
-| None                  | Hardware encoding (nevc or none).  NEVC is nVidia encoding                                 |
+| None                  | Hardware GPU encoding (nevc, amd, intel or none).  NEVC is nVidia encoding.                |
 | None                  | IMDB API Key for IMDB trailers - None if no key or Manual for user entered URLs            |
 |                       | (see IMDB trailer note below)                                                              |
 | Yes                   | Prepend "ytube_" to You Tube trailers.  This is helpful if you have manual trailers        |
